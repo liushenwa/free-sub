@@ -4,23 +4,38 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 - xiaohe
-  server: 113.22.140.197
+- name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
+  server: 27.69.70.18
+  port: 1034
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 02 - xiaohe
+  server: 113.161.185.238
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  server: 45.74.31.47
-  port: 6494
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
-  server: 116.104.52.59
-  port: 1100
+- name: 🇻🇳 越南 (Vietnam) 03 - xiaohe
+  server: 45.74.31.40
+  port: 6516
   udp: true
   type: socks5
 - name: 🇻🇳 越南 (Vietnam) 04 - xiaohe
-  server: 113.161.185.160
+  server: 45.74.31.42
+  port: 4038
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  server: 171.253.90.204
+  port: 1082
+  udp: true
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
+  server: 58.187.97.254
+  port: 1031
+  udp: true
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 07 - xiaohe
+  server: 113.161.251.9
   port: 1080
   udp: true
   type: socks4
@@ -29,18 +44,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 07 - xiaohe
 rules:
 - MATCH,PROXIES

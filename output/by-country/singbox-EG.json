@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "45.190.13.12",
+      "server": "154.236.176.51",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇭🇳 HN 01 - xiaohe"
+      "tag": "🇪🇬 埃及 (Egypt) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇳 HN 01 - xiaohe"
+        "🇪🇬 埃及 (Egypt) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇳 HN 01 - xiaohe"
+        "🇪🇬 埃及 (Egypt) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

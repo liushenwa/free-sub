@@ -20,29 +20,19 @@ proxies:
   password: jHsK2gqs
 - name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
   server: 58.187.97.254
-  port: 1062
+  port: 1112
   udp: true
-  type: socks5
+  type: socks4
 - name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
-  server: 27.69.71.254
-  port: 1031
+  server: 116.104.52.124
+  port: 1112
   udp: true
-  type: socks5
+  type: socks4
 - name: 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
   server: 171.253.90.204
-  port: 1036
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  server: 27.69.71.254
-  port: 1033
+  port: 1092
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  server: 27.77.229.107
-  port: 1080
-  udp: true
-  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,8 +43,6 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,7 +53,5 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

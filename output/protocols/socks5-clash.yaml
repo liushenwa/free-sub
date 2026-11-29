@@ -4,69 +4,67 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  server: 59.11.209.162
+- name: 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
+  server: 66.154.112.131
   port: 1080
   udp: true
   type: socks5
 - name: 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  server: 103.184.113.236
-  port: 62000
-  udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1095
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
   server: 103.184.113.190
   port: 62000
   udp: true
   type: socks5
   username: qT46DZLv
   password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1064
+- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  server: 103.184.113.236
+  port: 62000
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1119
-  udp: true
-  type: socks5
-- name: 🇳🇱 荷兰 (Netherlands) 07 ★★★★☆ 家宽 - xiaohe
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: 🇳🇱 荷兰 (Netherlands) 04 ★★★★☆ 家宽 - xiaohe
   server: 45.77.27.98
   port: 10802
   udp: true
   type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
-  server: 94.194.166.52
-  port: 42000
+- name: 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  server: 27.69.71.254
+  port: 1031
   udp: true
   type: socks5
-  username: userLRgK
-  password: KsPAxZGn
-- name: 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
+- name: 🇸🇧 SB 06 ★★★★☆ 家宽 - xiaohe
+  server: 150.228.196.110
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 07 - xiaohe
+  server: 104.222.242.132
+  port: 20000
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
   server: 94.194.164.203
   port: 62000
   udp: true
   type: socks5
   username: rVkkraqT
   password: 2j7CCZQb
-- name: 🇧🇷 巴西 (Brazil) 10 - xiaohe
-  server: 191.7.129.133
-  port: 62000
+- name: 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
+  server: 94.194.166.52
+  port: 42000
   udp: true
   type: socks5
-  username: uwrgfkwg
-  password: 0mvrt5jb
-- name: 🇻🇳 越南 (Vietnam) 11 - xiaohe
-  server: 45.74.31.40
-  port: 6787
+  username: userLRgK
+  password: KsPAxZGn
+- name: 🇬🇧 英国 (United Kingdom) 10 - xiaohe
+  server: 209.250.236.82
+  port: 10802
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
+  server: 46.174.121.3
+  port: 8090
   udp: true
   type: socks5
 - name: 🇮🇩 印尼 (Indonesia) 12 - xiaohe
@@ -76,67 +74,69 @@ proxies:
   type: socks5
   username: gebHTLF6
   password: APJ7RmY9
-- name: 🇮🇩 印尼 (Indonesia) 13 - xiaohe
-  server: 202.155.99.32
-  port: 62000
-  udp: true
-  type: socks5
-  username: gebHTLF6
-  password: APJ7RmY9
-- name: 🇹🇭 泰国 (Thailand) 14 - xiaohe
-  server: 103.14.164.202
-  port: 42000
-  udp: true
-  type: socks5
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 🇹🇭 泰国 (Thailand) 15 - xiaohe
-  server: 109.66.136.194
-  port: 62000
-  udp: true
-  type: socks5
-  username: r3ZzP8WW
-  password: zdnivBaI
-- name: 🇹🇭 泰国 (Thailand) 16 - xiaohe
-  server: 109.66.136.42
-  port: 62000
-  udp: true
-  type: socks5
-  username: r3ZzP8WW
-  password: zdnivBaI
-- name: 🇹🇭 泰国 (Thailand) 17 - xiaohe
-  server: 103.14.164.30
-  port: 42000
-  udp: true
-  type: socks5
-  username: route164JIa2CBPxfy
-  password: VAwyJQX0iKMJiyCw5UVK9wGH
-- name: 🇹🇭 泰国 (Thailand) 18 - xiaohe
-  server: 82.47.152.151
-  port: 42000
-  udp: true
-  type: socks5
-  username: userLjVB
-  password: Ks4Iab43
-- name: 🇹🇭 泰国 (Thailand) 19 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 13 - xiaohe
   server: 168.222.8.4
   port: 42000
   udp: true
   type: socks5
   username: JPjarpW3
   password: ao3W5ZML
-- name: 🇻🇳 越南 (Vietnam) 20 - xiaohe
-  server: 45.74.31.40
-  port: 6839
+- name: 🇹🇭 泰国 (Thailand) 14 - xiaohe
+  server: 82.47.154.48
+  port: 42000
   udp: true
   type: socks5
-- name: 🇹🇭 泰国 (Thailand) 21 - xiaohe
+  username: userMGEj
+  password: KsySvCAP
+- name: 🇹🇭 泰国 (Thailand) 15 - xiaohe
+  server: 82.47.152.151
+  port: 42000
+  udp: true
+  type: socks5
+  username: userLjVB
+  password: Ks4Iab43
+- name: 🇹🇭 泰国 (Thailand) 16 - xiaohe
+  server: 103.14.164.202
+  port: 42000
+  udp: true
+  type: socks5
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 🇹🇭 泰国 (Thailand) 17 - xiaohe
+  server: 109.66.136.234
+  port: 62000
+  udp: true
+  type: socks5
+  username: r3ZzP8WW
+  password: zdnivBaI
+- name: 🇹🇭 泰国 (Thailand) 18 - xiaohe
+  server: 109.66.136.194
+  port: 62000
+  udp: true
+  type: socks5
+  username: r3ZzP8WW
+  password: zdnivBaI
+- name: 🇹🇭 泰国 (Thailand) 19 - xiaohe
+  server: 168.222.8.66
+  port: 42000
+  udp: true
+  type: socks5
+  username: JPjarpW3
+  password: ao3W5ZML
+- name: 🇹🇭 泰国 (Thailand) 20 - xiaohe
   server: 151.246.109.158
   port: 42000
   udp: true
   type: socks5
   username: AJ3d9gJw
   password: 1pB7HV6u
+- name: 🇹🇭 泰国 (Thailand) 21 - xiaohe
+  server: 168.222.8.119
+  port: 42000
+  udp: true
+  type: socks5
+  username: JPjarpW3
+  password: ao3W5ZML
 - name: 🇹🇭 泰国 (Thailand) 22 - xiaohe
   server: 192.204.15.192
   port: 42000
@@ -145,7 +145,7 @@ proxies:
   username: X3s3JteD
   password: mpbK00Pl
 - name: 🇹🇭 泰国 (Thailand) 23 - xiaohe
-  server: 109.66.136.234
+  server: 109.66.136.42
   port: 62000
   udp: true
   type: socks5
@@ -158,65 +158,63 @@ proxies:
   type: socks5
   username: r3ZzP8WW
   password: zdnivBaI
-- name: 🇹🇭 泰国 (Thailand) 25 - xiaohe
-  server: 168.222.8.66
-  port: 42000
+- name: 🇻🇳 越南 (Vietnam) 25 - xiaohe
+  server: 45.74.31.47
+  port: 7734
   udp: true
   type: socks5
-  username: JPjarpW3
-  password: ao3W5ZML
-- name: 🇹🇭 泰国 (Thailand) 26 - xiaohe
+- name: 🇵🇱 波兰 (Poland) 26 - xiaohe
+  server: 185.100.85.64
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 27 - xiaohe
+  server: 45.74.31.47
+  port: 7446
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 28 - xiaohe
+  server: 45.74.31.47
+  port: 7693
+  udp: true
+  type: socks5
+- name: 🇹🇭 泰国 (Thailand) 29 - xiaohe
   server: 192.204.15.138
   port: 42000
   udp: true
   type: socks5
   username: X3s3JteD
   password: mpbK00Pl
-- name: 🇻🇳 越南 (Vietnam) 27 ★★★★★ 移动家宽 - xiaohe
-  server: 58.187.97.254
-  port: 1060
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 28 - xiaohe
-  server: 24.121.176.155
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇹🇭 泰国 (Thailand) 29 - xiaohe
-  server: 168.222.8.119
+- name: 🇹🇭 泰国 (Thailand) 30 - xiaohe
+  server: 103.14.164.30
   port: 42000
   udp: true
   type: socks5
-  username: JPjarpW3
-  password: ao3W5ZML
-- name: 🇻🇳 越南 (Vietnam) 30 ★★★★☆ 家宽 - xiaohe
-  server: 58.187.97.254
-  port: 1065
+  username: route164JIa2CBPxfy
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+- name: 🇨🇴 哥伦比亚 (Colombia) 31 - xiaohe
+  server: 45.74.31.42
+  port: 28041
   udp: true
   type: socks5
-- name: 🇷🇺 俄罗斯 (Russia) 31 - xiaohe
-  server: 193.233.90.71
-  port: 40000
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 32 - xiaohe
+- name: 🇨🇴 哥伦比亚 (Colombia) 32 - xiaohe
   server: 45.74.31.47
-  port: 7454
+  port: 7680
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 33 - xiaohe
-  server: 45.74.31.41
-  port: 4475
-  udp: true
-  type: socks5
-- name: 🇹🇷 土耳其 (Turkey) 34 - xiaohe
-  server: 87.76.138.49
+- name: 🇮🇩 印尼 (Indonesia) 33 - xiaohe
+  server: 45.198.20.28
   port: 1080
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 35 - xiaohe
-  server: 45.74.31.42
-  port: 4042
+- name: 🇨🇴 哥伦比亚 (Colombia) 34 - xiaohe
+  server: 45.74.31.47
+  port: 7705
+  udp: true
+  type: socks5
+- name: 🇷🇺 俄罗斯 (Russia) 35 - xiaohe
+  server: 85.192.62.79
+  port: 1080
   udp: true
   type: socks5
 proxy-groups:
@@ -224,80 +222,80 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇸🇧 SB 06 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 07 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 10 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 11 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 10 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 12 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 13 - xiaohe
   - 🇹🇭 泰国 (Thailand) 14 - xiaohe
   - 🇹🇭 泰国 (Thailand) 15 - xiaohe
   - 🇹🇭 泰国 (Thailand) 16 - xiaohe
   - 🇹🇭 泰国 (Thailand) 17 - xiaohe
   - 🇹🇭 泰国 (Thailand) 18 - xiaohe
   - 🇹🇭 泰国 (Thailand) 19 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 20 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 20 - xiaohe
   - 🇹🇭 泰国 (Thailand) 21 - xiaohe
   - 🇹🇭 泰国 (Thailand) 22 - xiaohe
   - 🇹🇭 泰国 (Thailand) 23 - xiaohe
   - 🇹🇭 泰国 (Thailand) 24 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 25 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 26 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 27 ★★★★★ 移动家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 28 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 25 - xiaohe
+  - 🇵🇱 波兰 (Poland) 26 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 27 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 28 - xiaohe
   - 🇹🇭 泰国 (Thailand) 29 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 30 ★★★★☆ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 31 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 32 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 33 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 34 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 35 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 30 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 31 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 32 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 33 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 34 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 35 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇸🇧 SB 06 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 07 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 08 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 09 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 10 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 11 - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 10 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 12 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 13 - xiaohe
   - 🇹🇭 泰国 (Thailand) 14 - xiaohe
   - 🇹🇭 泰国 (Thailand) 15 - xiaohe
   - 🇹🇭 泰国 (Thailand) 16 - xiaohe
   - 🇹🇭 泰国 (Thailand) 17 - xiaohe
   - 🇹🇭 泰国 (Thailand) 18 - xiaohe
   - 🇹🇭 泰国 (Thailand) 19 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 20 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 20 - xiaohe
   - 🇹🇭 泰国 (Thailand) 21 - xiaohe
   - 🇹🇭 泰国 (Thailand) 22 - xiaohe
   - 🇹🇭 泰国 (Thailand) 23 - xiaohe
   - 🇹🇭 泰国 (Thailand) 24 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 25 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 26 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 27 ★★★★★ 移动家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 28 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 25 - xiaohe
+  - 🇵🇱 波兰 (Poland) 26 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 27 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 28 - xiaohe
   - 🇹🇭 泰国 (Thailand) 29 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 30 ★★★★☆ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 31 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 32 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 33 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 34 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 35 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 30 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 31 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 32 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 33 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 34 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 35 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,52 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1059
+  server: 42.112.14.230
+  port: 1077
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  server: 103.184.113.236
-  port: 62000
-  udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
   server: 103.184.113.190
   port: 62000
   udp: true
   type: socks5
   username: qT46DZLv
   password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1095
+- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  server: 103.184.113.236
+  port: 62000
   udp: true
   type: socks5
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
+  server: 58.187.97.254
+  port: 1044
+  udp: true
+  type: socks4
 - name: 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   server: 171.253.90.204
-  port: 1064
+  port: 1053
   udp: true
-  type: socks5
+  type: socks4
 - name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  server: 27.69.71.254
-  port: 1094
+  server: 42.112.14.230
+  port: 1101
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1102
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1050
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1119
+  server: 27.69.71.254
+  port: 1031
   udp: true
   type: socks5
 proxy-groups:
@@ -65,8 +55,6 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -79,7 +67,5 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

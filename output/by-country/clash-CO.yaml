@@ -1,0 +1,53 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe
+  server: 45.74.31.47
+  port: 7693
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  server: 45.74.31.42
+  port: 28041
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
+  server: 45.74.31.47
+  port: 7680
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  server: 181.143.31.242
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+  server: 45.74.31.47
+  port: 7705
+  udp: true
+  type: socks5
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+rules:
+- MATCH,PROXIES

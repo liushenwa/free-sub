@@ -4,82 +4,89 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
+  server: 171.253.90.204
+  port: 1059
+  udp: true
+  type: socks4
+- name: 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
   server: 59.11.209.162
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  server: 24.240.201.212
-  port: 1080
-  udp: true
-  type: socks5
 - name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
-  server: 103.184.113.190
-  port: 62000
-  udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
   server: 103.184.113.236
   port: 62000
   udp: true
   type: socks5
   username: qT46DZLv
   password: jHsK2gqs
-- name: 🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe
-  server: 110.34.8.100
-  port: 1080
+- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  server: 103.184.113.190
+  port: 62000
   udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 06 ★★★★★ 家宽 - xiaohe
+  type: socks5
+  username: qT46DZLv
+  password: jHsK2gqs
+- name: 🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe
   server: 110.34.10.226
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★★ 移动家宽 - xiaohe
-  server: 58.187.97.254
-  port: 1112
+- name: 🇳🇵 尼泊尔 (Nepal) 06 ★★★★★ 家宽 - xiaohe
+  server: 110.34.8.100
+  port: 1080
   udp: true
   type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 08 ★★★★★ 移动家宽 - xiaohe
-  server: 102.0.42.244
+- name: 🇳🇵 尼泊尔 (Nepal) 07 ★★★★★ 家宽 - xiaohe
+  server: 110.34.1.212
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇹🇭 泰国 (Thailand) 08 ★★★★★ 家宽 - xiaohe
+  server: 49.0.85.207
   port: 1080
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 09 ★★★★★ 移动家宽 - xiaohe
-  server: 116.104.52.124
-  port: 1112
+  server: 171.253.90.204
+  port: 1095
   udp: true
-  type: socks4
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 10 ★★★★★ 移动家宽 - xiaohe
+  server: 171.253.90.204
+  port: 1064
+  udp: true
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 06 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★★ 移动家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 08 ★★★★★ 移动家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 07 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 09 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 10 ★★★★★ 移动家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe
   - 🇳🇵 尼泊尔 (Nepal) 06 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★★ 移动家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 08 ★★★★★ 移动家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 07 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 ★★★★★ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 09 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 10 ★★★★★ 移动家宽 - xiaohe
 rules:
 - MATCH,PROXIES

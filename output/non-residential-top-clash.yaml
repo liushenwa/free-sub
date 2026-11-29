@@ -5,51 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  server: 94.194.164.203
-  port: 62000
-  udp: true
-  type: socks5
-  username: rVkkraqT
-  password: 2j7CCZQb
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   server: 94.194.166.52
   port: 42000
   udp: true
   type: socks5
   username: userLRgK
   password: KsPAxZGn
+- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
+  server: 94.194.164.203
+  port: 62000
+  udp: true
+  type: socks5
+  username: rVkkraqT
+  password: 2j7CCZQb
 - name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 188.150.229.60
   port: 5678
   udp: true
   type: socks4
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 85.192.62.252
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
+- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
   server: 191.7.129.133
   port: 62000
   udp: true
   type: socks5
   username: uwrgfkwg
   password: 0mvrt5jb
-- name: 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
-  server: 27.69.70.18
-  port: 1034
+- name: 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
+  server: 58.187.97.254
+  port: 1060
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
   server: 171.253.90.204
-  port: 1082
+  port: 1034
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 08 ★★★★★ 移动家宽 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
   server: 58.187.97.254
-  port: 1031
+  port: 1065
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
@@ -58,11 +53,10 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★★ 移动家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -71,10 +65,9 @@ proxy-groups:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★★ 移动家宽 - xiaohe
 rules:
 - MATCH,PROXIES

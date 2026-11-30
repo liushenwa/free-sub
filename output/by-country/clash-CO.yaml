@@ -5,25 +5,55 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe
-  server: 45.74.31.46
-  port: 17882
-  udp: true
-  type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
-  server: 45.74.31.47
-  port: 7826
-  udp: true
-  type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
   server: 181.143.31.242
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+- name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
   server: 45.74.31.47
-  port: 7820
+  port: 8490
   udp: true
   type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
+  server: 45.74.31.47
+  port: 8533
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  server: 45.74.31.47
+  port: 8504
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+  server: 45.74.31.47
+  port: 8520
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe
+  server: 45.74.31.47
+  port: 8566
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  server: 45.74.31.40
+  port: 7551
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
+  server: 45.74.31.40
+  port: 7572
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 09 - xiaohe
+  server: 45.74.31.41
+  port: 38301
+  udp: true
+  type: socks5
+- name: 🇨🇴 哥伦比亚 (Colombia) 10 - xiaohe
+  server: 177.253.226.210
+  port: 1080
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +63,12 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 09 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -42,5 +78,11 @@ proxy-groups:
   - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe
   - 🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 09 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 10 - xiaohe
 rules:
 - MATCH,PROXIES

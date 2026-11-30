@@ -5,10 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
-  server: 163.128.137.239
-  port: 1080
+  server: 202.155.99.32
+  port: 62000
   udp: true
-  type: socks4
+  type: socks5
+  username: gebHTLF6
+  password: APJ7RmY9
 - name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   server: 202.155.99.212
   port: 62000
@@ -16,26 +18,6 @@ proxies:
   type: socks5
   username: gebHTLF6
   password: APJ7RmY9
-- name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  server: 41.216.186.68
-  port: 80
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  server: 43.248.27.11
-  port: 54730
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: 103.75.54.125
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 06 - xiaohe
-  server: 117.102.115.158
-  port: 4153
-  udp: true
-  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -43,10 +25,6 @@ proxy-groups:
   - AUTO
   - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,9 +32,5 @@ proxy-groups:
   proxies:
   - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 06 - xiaohe
 rules:
 - MATCH,PROXIES

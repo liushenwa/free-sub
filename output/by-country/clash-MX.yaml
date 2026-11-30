@@ -5,19 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  server: 94.194.164.203
-  port: 62000
-  udp: true
-  type: socks5
-  username: rVkkraqT
-  password: 2j7CCZQb
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   server: 94.194.166.52
   port: 42000
   udp: true
   type: socks5
   username: userLRgK
   password: KsPAxZGn
+- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
+  server: 94.194.164.203
+  port: 62000
+  udp: true
+  type: socks5
+  username: rVkkraqT
+  password: 2j7CCZQb
 proxy-groups:
 - name: PROXIES
   type: select

@@ -5,45 +5,73 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "171.253.90.204",
-      "server_port": 1058,
-      "version": "4",
+      "server": "45.74.31.42",
+      "server_port": 4214,
+      "version": "5",
       "tag": "🇻🇳 越南 (Vietnam) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "171.253.90.204",
-      "server_port": 1038,
-      "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 02 - xiaohe"
+      "server": "58.187.97.254",
+      "server_port": 1069,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "171.253.90.204",
-      "server_port": 1055,
-      "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe"
+      "server": "45.74.31.41",
+      "server_port": 4511,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "45.74.31.47",
-      "server_port": 7734,
+      "server": "45.74.31.41",
+      "server_port": 4628,
       "version": "5",
       "tag": "🇻🇳 越南 (Vietnam) 04 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "45.74.31.47",
-      "server_port": 7446,
-      "version": "5",
-      "tag": "🇻🇳 越南 (Vietnam) 05 - xiaohe"
+      "server": "171.253.91.148",
+      "server_port": 1066,
+      "version": "4",
+      "tag": "🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "171.253.91.148",
-      "server_port": 1033,
+      "server": "45.74.31.41",
+      "server_port": 4580,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 06 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "116.104.52.59",
+      "server_port": 1065,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "113.161.185.238",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇻🇳 越南 (Vietnam) 08 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "45.74.31.42",
+      "server_port": 4042,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 09 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "45.74.31.47",
+      "server_port": 7722,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 10 - xiaohe"
     },
     {
       "type": "selector",
@@ -51,11 +79,15 @@
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 - xiaohe",
         "🇻🇳 越南 (Vietnam) 04 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 05 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe"
+        "🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 08 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 09 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 10 - xiaohe"
       ]
     },
     {
@@ -63,11 +95,15 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 03 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 - xiaohe",
         "🇻🇳 越南 (Vietnam) 04 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 05 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 06 ★★★★★ 移动家宽 - xiaohe"
+        "🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 08 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 09 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 10 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

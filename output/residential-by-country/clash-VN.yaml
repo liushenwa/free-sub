@@ -5,44 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 42.112.14.230
-  port: 1077
+  server: 58.187.97.254
+  port: 1073
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  server: 103.184.113.190
-  port: 62000
-  udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
   server: 103.184.113.236
   port: 62000
   udp: true
   type: socks5
   username: qT46DZLv
   password: jHsK2gqs
+- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  server: 103.184.113.190
+  port: 62000
+  udp: true
+  type: socks5
+  username: qT46DZLv
+  password: jHsK2gqs
 - name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 移动家宽 - xiaohe
-  server: 58.187.97.254
-  port: 1044
+  server: 116.104.52.59
+  port: 1095
   udp: true
-  type: socks4
+  type: socks5
 - name: 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
-  server: 171.253.90.204
-  port: 1053
+  server: 116.104.52.59
+  port: 1112
   udp: true
-  type: socks4
+  type: socks5
 - name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  server: 42.112.14.230
-  port: 1101
+  server: 171.247.158.166
+  port: 1080
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+  server: 171.253.90.204
+  port: 1038
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
   server: 27.69.71.254
   port: 1031
   udp: true
   type: socks5
+- name: 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
+  server: 171.253.90.204
+  port: 1120
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 10 ★★★★☆ 家宽 - xiaohe
+  server: 116.104.52.59
+  port: 1079
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +70,9 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 10 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -67,5 +85,8 @@ proxy-groups:
   - 🇻🇳 越南 (Vietnam) 05 ★★★★★ 移动家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
   - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 09 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 10 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

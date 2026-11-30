@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "150.228.196.110",
-      "server_port": 1080,
+      "server": "45.77.27.98",
+      "server_port": 10805,
       "version": "5",
-      "tag": "🇸🇧 SB 01 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇩🇪 德国 (Germany) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇧 SB 01 ★★★★☆ 家宽 - xiaohe"
+        "🇩🇪 德国 (Germany) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇧 SB 01 ★★★★☆ 家宽 - xiaohe"
+        "🇩🇪 德国 (Germany) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

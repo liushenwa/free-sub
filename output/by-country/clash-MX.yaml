@@ -5,24 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  server: 94.194.166.52
-  port: 42000
-  udp: true
-  type: socks5
-  username: userLRgK
-  password: KsPAxZGn
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
   server: 94.194.164.203
   port: 62000
   udp: true
   type: socks5
   username: rVkkraqT
   password: 2j7CCZQb
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 189.201.187.3
-  port: 4145
+- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
+  server: 94.194.166.52
+  port: 42000
   udp: true
-  type: socks4
+  type: socks5
+  username: userLRgK
+  password: KsPAxZGn
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,7 +25,6 @@ proxy-groups:
   - AUTO
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,6 +32,5 @@ proxy-groups:
   proxies:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
 rules:
 - MATCH,PROXIES

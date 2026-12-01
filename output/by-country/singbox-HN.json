@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "188.150.229.60",
-      "server_port": 5678,
+      "server": "45.190.13.12",
+      "server_port": 1080,
       "version": "4",
-      "tag": "🇸🇪 瑞典 (Sweden) 01 - xiaohe"
+      "tag": "🇭🇳 HN 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇪 瑞典 (Sweden) 01 - xiaohe"
+        "🇭🇳 HN 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇪 瑞典 (Sweden) 01 - xiaohe"
+        "🇭🇳 HN 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

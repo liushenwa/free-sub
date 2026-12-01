@@ -6,12 +6,17 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 - xiaohe
   server: 104.222.242.132
-  port: 20000
+  port: 20167
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 02 - xiaohe
+  server: 204.194.54.68
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 03 - xiaohe
   server: 104.222.242.132
-  port: 20167
+  port: 20000
   udp: true
   type: socks5
 proxy-groups:
@@ -21,6 +26,7 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -28,5 +34,6 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
 rules:
 - MATCH,PROXIES

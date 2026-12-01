@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "31.7.86.35",
+      "server": "59.103.44.149",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇮🇶 IQ 01 - xiaohe"
+      "tag": "🇵🇰 巴基斯坦 (Pakistan) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇶 IQ 01 - xiaohe"
+        "🇵🇰 巴基斯坦 (Pakistan) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇶 IQ 01 - xiaohe"
+        "🇵🇰 巴基斯坦 (Pakistan) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

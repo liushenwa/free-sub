@@ -4,38 +4,53 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 - xiaohe
-  server: 185.110.124.76
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 02 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 - xiaohe
   server: 104.222.242.132
   port: 20167
   udp: true
   type: socks5
-- name: 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
+- name: 🇺🇸 美国 (United States) 02 - xiaohe
+  server: 69.36.63.128
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
+  server: 103.159.225.30
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 04 - xiaohe
+  server: 116.97.117.27
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  server: 188.132.150.252
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
   server: 103.140.83.101
   port: 4145
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  server: 177.66.43.189
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  server: 45.198.32.120
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇱🇾 LY 06 - xiaohe
-  server: 38.252.48.153
+- name: 🇿🇦 南非 (South Africa) 07 - xiaohe
+  server: 102.36.127.249
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 07 - xiaohe
-  server: 206.246.26.1
+- name: 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  server: 202.40.179.18
+  port: 4145
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 09 - xiaohe
+  server: 103.82.246.255
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
+  server: 178.158.198.212
   port: 1080
   udp: true
   type: socks5
@@ -44,24 +59,30 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇺🇸 美国 (United States) 02 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  - 🇱🇾 LY 06 - xiaohe
-  - 🇺🇸 美国 (United States) 07 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
+  - 🇿🇦 南非 (South Africa) 07 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 09 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇺🇸 美国 (United States) 02 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
-  - 🇱🇾 LY 06 - xiaohe
-  - 🇺🇸 美国 (United States) 07 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 03 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
+  - 🇿🇦 南非 (South Africa) 07 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 09 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaohe
 rules:
 - MATCH,PROXIES

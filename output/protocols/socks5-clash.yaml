@@ -4,18 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  server: 72.201.133.73
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 02 - xiaohe
   server: 104.222.242.132
   port: 20167
   udp: true
   type: socks5
-- name: 🇱🇾 LY 02 - xiaohe
-  server: 38.252.48.153
+- name: 🇿🇦 南非 (South Africa) 03 - xiaohe
+  server: 102.36.127.249
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 03 - xiaohe
-  server: 206.246.26.1
+- name: 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  server: 103.82.246.255
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 178.158.198.212
   port: 1080
   udp: true
   type: socks5
@@ -24,16 +34,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
-  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇿🇦 南非 (South Africa) 03 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
-  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇿🇦 南非 (South Africa) 03 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 rules:
 - MATCH,PROXIES

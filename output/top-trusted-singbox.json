@@ -5,24 +5,17 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "69.87.200.101",
+      "server": "104.222.242.132",
       "server_port": 20167,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "192.154.208.112",
-      "server_port": 9000,
+      "server": "31.42.2.113",
+      "server_port": 5678,
       "version": "4",
-      "tag": "🇺🇸 美国 (United States) 02 ★★★★★ 移动家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.36.63.128",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇺🇸 美国 (United States) 03 - xiaohe"
+      "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe"
     },
     {
       "type": "selector",
@@ -30,8 +23,7 @@
       "outbounds": [
         "auto",
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 ★★★★★ 移动家宽 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe"
+        "🇵🇱 波兰 (Poland) 02 - xiaohe"
       ]
     },
     {
@@ -39,8 +31,7 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 ★★★★★ 移动家宽 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe"
+        "🇵🇱 波兰 (Poland) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

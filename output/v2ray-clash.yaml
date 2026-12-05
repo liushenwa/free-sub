@@ -4,113 +4,169 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 - xiaohe
-  server: 104.222.242.132
+- name: 🇦🇷 阿根廷 (Argentina) 01 ★★★★★ 家宽 - xiaohe
+  server: 45.74.31.47
+  port: 12638
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 02 ★★★★☆ 家宽 - xiaohe
+  server: 45.115.115.37
+  port: 9090
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 03 - xiaohe
+  server: 69.87.200.101
   port: 20167
   udp: true
   type: socks5
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 31.42.2.113
-  port: 5678
+- name: 🇮🇹 意大利 (Italy) 04 - xiaohe
+  server: 45.74.31.46
+  port: 9080
   udp: true
-  type: socks4
-- name: 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
-  server: 115.147.47.214
+  type: socks5
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  server: 188.132.150.252
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
-  server: 203.190.8.59
-  port: 1088
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  server: 217.14.192.183
+  port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
+- name: 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
   server: 103.140.83.101
   port: 4145
   udp: true
   type: socks4
-- name: 🇨🇬 CG 06 - xiaohe
-  server: 102.64.116.97
-  port: 4145
+- name: 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  server: 203.190.8.59
+  port: 1088
   udp: true
   type: socks4
-- name: 🇨🇲 CM 07 - xiaohe
-  server: 41.216.232.213
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 08 - xiaohe
-  server: 45.74.31.41
-  port: 23844
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - xiaohe
+  server: 31.169.30.214
+  port: 1080
   udp: true
   type: socks5
-- name: 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
-  server: 93.100.74.173
-  port: 8088
-  udp: true
-  type: socks5
-- name: 🇮🇹 意大利 (Italy) 10 - xiaohe
-  server: 45.74.31.40
-  port: 9792
-  udp: true
-  type: socks5
-- name: 🇮🇩 印尼 (Indonesia) 11 - xiaohe
-  server: 103.168.123.92
+- name: 🇵🇱 波兰 (Poland) 10 - xiaohe
+  server: 31.42.2.113
   port: 5678
   udp: true
   type: socks4
-- name: 🇮🇹 意大利 (Italy) 12 - xiaohe
-  server: 45.74.31.47
-  port: 10424
+- name: 🇮🇩 印尼 (Indonesia) 11 - xiaohe
+  server: 45.74.31.41
+  port: 8904
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 12 - xiaohe
+  server: 45.74.31.42
+  port: 7887
   udp: true
   type: socks5
 - name: 🇮🇩 印尼 (Indonesia) 13 - xiaohe
-  server: 45.74.31.46
-  port: 22523
+  server: 45.74.31.42
+  port: 8169
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 14 - xiaohe
-  server: 69.36.63.128
+- name: 🇮🇩 印尼 (Indonesia) 14 - xiaohe
+  server: 45.74.31.47
+  port: 11899
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 15 - xiaohe
+  server: 45.74.31.40
+  port: 10836
+  udp: true
+  type: socks5
+- name: 🇬🇷 希腊 (Greece) 16 - xiaohe
+  server: 84.205.229.213
+  port: 8080
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 17 - xiaohe
+  server: 45.198.32.120
   port: 1080
   udp: true
   type: socks4
+- name: 🇦🇷 阿根廷 (Argentina) 18 ★★★★★ 家宽 - xiaohe
+  server: 45.74.31.42
+  port: 8130
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 19 - xiaohe
+  server: 45.74.31.47
+  port: 11675
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 20 - xiaohe
+  server: 45.74.31.47
+  port: 11554
+  udp: true
+  type: socks5
+- name: 🇦🇷 阿根廷 (Argentina) 21 ★★★★★ 家宽 - xiaohe
+  server: 45.74.31.47
+  port: 12529
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 22 - xiaohe
+  server: 45.74.31.47
+  port: 12640
+  udp: true
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 - xiaohe
-  - 🇵🇱 波兰 (Poland) 02 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
-  - 🇨🇬 CG 06 - xiaohe
-  - 🇨🇲 CM 07 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 08 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
-  - 🇮🇹 意大利 (Italy) 10 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇮🇹 意大利 (Italy) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 11 - xiaohe
-  - 🇮🇹 意大利 (Italy) 12 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 12 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
-  - 🇺🇸 美国 (United States) 14 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 14 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 15 - xiaohe
+  - 🇬🇷 希腊 (Greece) 16 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 17 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 18 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 19 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 20 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 21 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 22 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 - xiaohe
-  - 🇵🇱 波兰 (Poland) 02 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 03 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
-  - 🇨🇬 CG 06 - xiaohe
-  - 🇨🇲 CM 07 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 08 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 09 - xiaohe
-  - 🇮🇹 意大利 (Italy) 10 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇮🇹 意大利 (Italy) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 08 - xiaohe
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 09 - xiaohe
+  - 🇵🇱 波兰 (Poland) 10 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 11 - xiaohe
-  - 🇮🇹 意大利 (Italy) 12 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 12 - xiaohe
   - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
-  - 🇺🇸 美国 (United States) 14 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 14 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 15 - xiaohe
+  - 🇬🇷 希腊 (Greece) 16 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 17 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 18 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 19 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 20 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 21 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 22 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,13 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - xiaohe
-  server: 45.74.31.40
-  port: 9792
-  udp: true
-  type: socks5
-- name: 🇮🇹 意大利 (Italy) 02 - xiaohe
-  server: 45.74.31.47
-  port: 10424
+  server: 45.74.31.46
+  port: 9080
   udp: true
   type: socks5
 proxy-groups:
@@ -20,13 +15,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇹 意大利 (Italy) 01 - xiaohe
-  - 🇮🇹 意大利 (Italy) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇹 意大利 (Italy) 01 - xiaohe
-  - 🇮🇹 意大利 (Italy) 02 - xiaohe
 rules:
 - MATCH,PROXIES

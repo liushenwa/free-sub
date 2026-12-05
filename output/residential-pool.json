@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:32:08.740736+00:00",
+  "updated_at": "2026-12-05T16:52:09.196186+00:00",
   "description": "动态五星家宽候选池；下次运行会优先读取并重新测活。连续失败达到阈值自动移除。",
   "max_failures": 6,
   "nodes": [
@@ -354,7 +354,7 @@
       "source": "",
       "last_verified": "2026-12-04T10:14:20.037295+00:00",
       "consecutive_failures": 0,
-      "last_checked": "2026-12-05T05:32:08.740398+00:00"
+      "last_checked": "2026-12-05T16:52:09.195886+00:00"
     },
     {
       "raw": "socks5://104.161.23.122:5025",
@@ -521,7 +521,7 @@
       "source": "",
       "last_verified": "2026-10-26T18:13:37.626191+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-04T20:27:11.091580+00:00"
+      "last_checked": "2026-12-05T16:52:09.195894+00:00"
     },
     {
       "raw": "socks5://193.218.118.128:1080",
@@ -830,7 +830,7 @@
       "source": "",
       "last_verified": "2026-12-01T13:30:08.461393+00:00",
       "consecutive_failures": 0,
-      "last_checked": "2026-12-04T20:27:11.091587+00:00"
+      "last_checked": "2026-12-05T16:52:09.195900+00:00"
     },
     {
       "raw": "socks4://42.112.14.230:1077",
@@ -901,7 +901,7 @@
       "source": "",
       "last_verified": "2026-12-01T13:30:08.461459+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740408+00:00"
+      "last_checked": "2026-12-05T16:52:09.195903+00:00"
     },
     {
       "raw": "socks5://45.74.31.42:13639",
@@ -996,7 +996,7 @@
       "source": "",
       "last_verified": "2026-10-31T23:08:52.360292+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740413+00:00"
+      "last_checked": "2026-12-05T16:52:09.195906+00:00"
     },
     {
       "raw": "socks4://116.101.73.52:1057",
@@ -1139,7 +1139,7 @@
       "source": "",
       "last_verified": "2026-11-29T01:09:43.886641+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-11-30T20:56:43.386899+00:00"
+      "last_checked": "2026-12-05T16:52:09.195910+00:00"
     },
     {
       "raw": "socks4://112.208.1.3:1080",
@@ -1307,7 +1307,7 @@
       "source": "",
       "last_verified": "2026-11-01T03:39:05.399528+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740417+00:00"
+      "last_checked": "2026-12-05T16:52:09.195913+00:00"
     },
     {
       "raw": "socks4://171.253.90.204:1053",
@@ -1568,7 +1568,7 @@
       "source": "",
       "last_verified": "2026-11-28T00:04:42.064033+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-04T20:27:11.091605+00:00"
+      "last_checked": "2026-12-05T16:52:09.195917+00:00"
     },
     {
       "raw": "socks5://95.72.118.103:1080",
@@ -1616,7 +1616,7 @@
       "source": "",
       "last_verified": "2026-09-21T17:41:38.798984+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-11-26T00:11:19.102432+00:00"
+      "last_checked": "2026-12-05T16:52:09.195919+00:00"
     },
     {
       "raw": "socks4://171.253.90.204:1082",
@@ -1876,7 +1876,7 @@
       "source": "",
       "last_verified": "2026-11-26T00:11:19.097724+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740423+00:00"
+      "last_checked": "2026-12-05T16:52:09.195923+00:00"
     },
     {
       "raw": "socks4://58.187.97.254:1112",
@@ -1948,7 +1948,7 @@
       "source": "",
       "last_verified": "2026-12-01T13:30:08.461478+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740427+00:00"
+      "last_checked": "2026-12-05T16:52:09.195925+00:00"
     },
     {
       "raw": "socks4://58.187.97.254:1073",
@@ -2186,7 +2186,7 @@
       "source": "",
       "last_verified": "2026-11-29T22:36:01.813060+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740433+00:00"
+      "last_checked": "2026-12-05T16:52:09.195929+00:00"
     },
     {
       "raw": "socks4://91.230.154.221:4145",
@@ -2261,30 +2261,6 @@
       "last_checked": "2026-11-23T19:54:01.876968+00:00"
     },
     {
-      "raw": "socks5://72.201.133.73:1080",
-      "server": "72.201.133.73",
-      "port": 1080,
-      "proto": "socks",
-      "exit_ip": "72.201.133.73",
-      "country": "US",
-      "net_type": "residential",
-      "residential_score": 96,
-      "residential_stars": 5,
-      "anonymity": "unknown",
-      "anonymity_score": 48,
-      "risk_score": 10,
-      "fraud_score": 14,
-      "stability_rate": 1.0,
-      "survival_streak": 0,
-      "latency_ms": 2384,
-      "speed_bps": 666515,
-      "overall_score": 64,
-      "source": "",
-      "last_verified": "2026-12-03T18:02:50.708624+00:00",
-      "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740437+00:00"
-    },
-    {
       "raw": "socks4://111.125.154.22:1080",
       "server": "111.125.154.22",
       "port": 1080,
@@ -2306,7 +2282,7 @@
       "source": "",
       "last_verified": "2026-10-30T10:48:43.118936+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740439+00:00"
+      "last_checked": "2026-12-05T16:52:09.195932+00:00"
     },
     {
       "raw": "socks5://45.74.31.41:6580",
@@ -2640,7 +2616,7 @@
       "source": "",
       "last_verified": "2026-11-30T20:56:43.380133+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740444+00:00"
+      "last_checked": "2026-12-05T16:52:09.195936+00:00"
     },
     {
       "raw": "socks5://188.134.95.74:1080",
@@ -2759,7 +2735,7 @@
       "source": "",
       "last_verified": "2026-12-01T13:30:08.461449+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740448+00:00"
+      "last_checked": "2026-12-05T16:52:09.195938+00:00"
     },
     {
       "raw": "socks4://110.34.1.212:1080",
@@ -2783,7 +2759,7 @@
       "source": "",
       "last_verified": "2026-11-29T22:36:01.813088+00:00",
       "consecutive_failures": 0,
-      "last_checked": "2026-12-05T05:32:08.740450+00:00"
+      "last_checked": "2026-12-05T16:52:09.195940+00:00"
     },
     {
       "raw": "socks4://171.253.90.204:1059",
@@ -3019,7 +2995,30 @@
       "source": "",
       "last_verified": "2026-09-24T09:08:41.623001+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740453+00:00"
+      "last_checked": "2026-12-05T16:52:09.195943+00:00"
+    },
+    {
+      "raw": "socks5://72.201.133.73:1080",
+      "server": "72.201.133.73",
+      "port": 1080,
+      "proto": "socks",
+      "exit_ip": "72.201.133.73",
+      "country": "US",
+      "net_type": "residential",
+      "residential_score": 96,
+      "residential_stars": 5,
+      "anonymity": "unknown",
+      "anonymity_score": 48,
+      "risk_score": 10,
+      "fraud_score": 14,
+      "stability_rate": 1.0,
+      "survival_streak": 0,
+      "latency_ms": 3376,
+      "speed_bps": 519077,
+      "overall_score": 62,
+      "source": "",
+      "last_verified": "2026-12-05T16:52:09.191862+00:00",
+      "consecutive_failures": 0
     },
     {
       "raw": "socks5://45.74.31.47:5181",
@@ -3661,7 +3660,7 @@
       "source": "",
       "last_verified": "2026-12-01T13:30:08.461521+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-04T10:14:20.042053+00:00"
+      "last_checked": "2026-12-05T16:52:09.195949+00:00"
     },
     {
       "raw": "socks5://45.74.31.46:14504",
@@ -3708,7 +3707,7 @@
       "source": "",
       "last_verified": "2026-09-26T09:14:57.177781+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740462+00:00"
+      "last_checked": "2026-12-05T16:52:09.195951+00:00"
     },
     {
       "raw": "socks5://95.131.10.134:1080",
@@ -3875,7 +3874,7 @@
       "source": "",
       "last_verified": "2026-11-01T11:16:44.869142+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740465+00:00"
+      "last_checked": "2026-12-05T16:52:09.195954+00:00"
     },
     {
       "raw": "socks4://177.125.162.186:4145",
@@ -3945,7 +3944,7 @@
       "source": "",
       "last_verified": "2026-11-29T22:36:01.813106+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740467+00:00"
+      "last_checked": "2026-12-05T16:52:09.195957+00:00"
     },
     {
       "raw": "socks4://118.71.44.176:1105",
@@ -4064,7 +4063,7 @@
       "source": "",
       "last_verified": "2026-11-17T17:26:56.222681+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-04T20:27:11.091649+00:00"
+      "last_checked": "2026-12-05T16:52:09.195959+00:00"
     },
     {
       "raw": "socks4://102.0.42.244:1080",
@@ -4088,7 +4087,7 @@
       "source": "",
       "last_verified": "2026-11-29T22:36:01.813131+00:00",
       "consecutive_failures": 0,
-      "last_checked": "2026-12-05T05:32:08.740470+00:00"
+      "last_checked": "2026-12-05T16:52:09.195962+00:00"
     },
     {
       "raw": "socks5://188.32.80.88:1080",
@@ -4613,7 +4612,7 @@
       "source": "",
       "last_verified": "2026-11-30T05:31:23.959168+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740474+00:00"
+      "last_checked": "2026-12-05T16:52:09.195967+00:00"
     },
     {
       "raw": "socks5://185.191.229.11:6060",
@@ -4970,7 +4969,7 @@
       "source": "",
       "last_verified": "2026-11-24T04:42:43.135054+00:00",
       "consecutive_failures": 0,
-      "last_checked": "2026-12-04T10:14:20.042073+00:00"
+      "last_checked": "2026-12-05T16:52:09.195971+00:00"
     },
     {
       "raw": "socks5://27.69.71.254:1031",
@@ -5471,7 +5470,7 @@
       "source": "",
       "last_verified": "2026-10-31T10:17:01.750898+00:00",
       "consecutive_failures": 1,
-      "last_checked": "2026-12-05T05:32:08.740484+00:00"
+      "last_checked": "2026-12-05T16:52:09.195975+00:00"
     },
     {
       "raw": "socks5://185.148.146.218:38746",

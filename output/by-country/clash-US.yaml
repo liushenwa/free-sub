@@ -6,17 +6,17 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 - xiaohe
   server: 104.222.242.132
-  port: 20106
+  port: 20118
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 02 - xiaohe
   server: 104.222.245.104
-  port: 20167
+  port: 20036
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 03 - xiaohe
-  server: 104.222.242.132
-  port: 20118
+  server: 104.222.245.104
+  port: 20183
   udp: true
   type: socks5
 proxy-groups:

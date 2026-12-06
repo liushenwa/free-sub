@@ -4,38 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
-  server: 66.154.112.131
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  server: 177.26.117.41
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇷 巴西 (Brazil) 03 ★★★★☆ 家宽 - xiaohe
-  server: 177.26.117.101
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 04 - xiaohe
-  server: 104.222.242.132
-  port: 20118
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 05 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 - xiaohe
   server: 104.222.245.104
-  port: 20036
+  port: 20014
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 06 - xiaohe
-  server: 104.222.245.104
-  port: 20183
+- name: 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  server: 202.44.106.141
+  port: 1080
   udp: true
   type: socks5
-- name: 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
-  server: 109.102.62.174
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  server: 46.33.34.225
   port: 1080
   udp: true
   type: socks5
@@ -44,24 +24,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇺🇸 美国 (United States) 05 - xiaohe
-  - 🇺🇸 美国 (United States) 06 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇺🇸 美国 (United States) 05 - xiaohe
-  - 🇺🇸 美国 (United States) 06 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
 rules:
 - MATCH,PROXIES

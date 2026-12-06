@@ -5,45 +5,38 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "104.222.242.132",
-      "server_port": 20118,
+      "server": "104.222.245.104",
+      "server_port": 20014,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20036,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20183,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "188.132.150.252",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaohe"
     },
     {
       "type": "socks",
       "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "109.102.62.174",
+      "server": "202.44.106.141",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "46.33.34.225",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "205.209.66.105",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇸🇾 SY 05 - xiaohe"
     },
     {
       "type": "selector",
@@ -51,11 +44,10 @@
       "outbounds": [
         "auto",
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇸🇾 SY 05 - xiaohe"
       ]
     },
     {
@@ -63,11 +55,10 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 04 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
-        "🇷🇴 罗马尼亚 (Romania) 06 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇸🇾 SY 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

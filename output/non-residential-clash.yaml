@@ -4,50 +4,57 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 - xiaohe
+  server: 104.222.242.132
+  port: 20106
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 02 - xiaohe
+  server: 104.222.245.104
+  port: 20167
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 03 - xiaohe
+  server: 104.222.242.132
+  port: 20118
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
   server: 103.140.83.101
   port: 4145
   udp: true
   type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  server: 88.198.69.51
-  port: 1085
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  server: 188.132.150.252
+  port: 1080
   udp: true
-  type: socks5
-- name: 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
-  server: 130.94.58.104
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  server: 139.100.1.94
   port: 1080
   udp: true
   type: socks5
-- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  server: 177.66.43.189
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
-  server: 223.254.131.51
-  port: 10802
-  udp: true
-  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇺🇸 美国 (United States) 03 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 rules:
 - MATCH,PROXIES

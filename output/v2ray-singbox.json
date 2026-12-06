@@ -5,69 +5,78 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "72.201.133.73",
-      "server_port": 1080,
+      "server": "192.154.208.112",
+      "server_port": 9000,
+      "version": "4",
+      "tag": "🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.242.132",
+      "server_port": 20106,
       "version": "5",
-      "tag": "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇺🇸 美国 (United States) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20167,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.242.132",
+      "server_port": 20118,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
     },
     {
       "type": "socks",
       "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "88.198.69.51",
-      "server_port": 1085,
-      "version": "5",
-      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe"
+      "server": "188.132.150.252",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "130.94.58.104",
+      "server": "139.100.1.94",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇸🇦 沙特 (Saudi Arabia) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "177.66.43.189",
-      "server_port": 4145,
-      "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "223.254.131.51",
-      "server_port": 10802,
-      "version": "4",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇸🇦 沙特 (Saudi Arabia) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 06 - xiaohe"
+        "🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 02 - xiaohe",
+        "🇺🇸 美国 (United States) 03 - xiaohe",
+        "🇺🇸 美国 (United States) 04 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇸🇦 沙特 (Saudi Arabia) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇭🇰 中国香港 (Hong Kong) 06 - xiaohe"
+        "🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 02 - xiaohe",
+        "🇺🇸 美国 (United States) 03 - xiaohe",
+        "🇺🇸 美国 (United States) 04 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
+        "🇹🇷 土耳其 (Turkey) 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

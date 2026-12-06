@@ -1,61 +1,46 @@
 {
-  "generated_at": "2026-12-05T16:52:09.309535+00:00",
-  "raw_sources_nodes": 5333,
-  "parsed_candidates": 5133,
-  "tested_candidates": 2595,
-  "test_results": 432,
-  "final_nodes": 6,
+  "generated_at": "2026-12-06T01:39:10.383929+00:00",
+  "raw_sources_nodes": 5548,
+  "parsed_candidates": 5294,
+  "tested_candidates": 4309,
+  "test_results": 708,
+  "final_nodes": 7,
   "residential_nodes": 1,
-  "non_residential_nodes": 5,
+  "non_residential_nodes": 6,
   "precheck_stats": {
-    "passed": 1114,
-    "deferred": 1481,
+    "passed": 1702,
+    "deferred": 2607,
     "deferred_to_residential": 1,
-    "deferred_to_nonresidential": 0,
-    "deferred_residential_selection_rate": 0.07,
-    "deferred_nonresidential_selection_rate": 0.0,
-    "deferred_to_final_selection": 1,
-    "deferred_final_selection_rate": 0.07,
+    "deferred_to_nonresidential": 1,
+    "deferred_residential_selection_rate": 0.04,
+    "deferred_nonresidential_selection_rate": 0.04,
+    "deferred_to_final_selection": 2,
+    "deferred_final_selection_rate": 0.08,
     "residential_share_of_final": 100.0,
-    "nonresidential_share_of_final": 0.0
+    "nonresidential_share_of_final": 16.67
   },
-  "new_nodes": 5,
-  "disappeared_nodes": 21,
+  "new_nodes": 6,
+  "disappeared_nodes": 5,
   "protocol_stats": {
     "socks": {
-      "tested": 432,
-      "success": 153,
-      "success_rate": 35.4
+      "tested": 708,
+      "success": 161,
+      "success_rate": 22.7
     }
   },
   "new_node_ids": [
+    "598f924a5a38c33c02688f4e31eef9674459ec0e",
+    "963be2b95837b1cbafde219674d33a1478d1bf92",
+    "9ade55384d8c0643fbb1a4238be92305a431eadf",
+    "b04d168befbef2f2ba0cab4d76cc5454fff3aae2",
+    "be893b388397422a03c007a2e234aae2ab0ea06b",
+    "e9f38fd2b586ca35e92522ecea783d932caf7272"
+  ],
+  "disappeared_node_ids": [
     "0437943bdcf468b0a026d4b7961fb853524f41e0",
     "0a1f8f512d0d827b6b0dd290b9e2e976905f66da",
     "3dc1dde0b8e775dfc83a3211337fdd63a10aebe5",
     "402c0464c1d0ceddb1818fb0ee81cd7b67d0fc15",
     "608c68e05d9b32b45c6cd696097dbab61dd5dfc1"
-  ],
-  "disappeared_node_ids": [
-    "075f2325d337d8b24993da3a03ec14ac55044386",
-    "17823694487a725870017f98163e43b6d1bee2e3",
-    "2431631e81cfe71ab7f8d4194b7f5f307e026ba2",
-    "281afa02f23f1676917b48ce6c1033394dae7917",
-    "449943de98864dd24a46898cec8cea15d497a6b3",
-    "497ec101aa7f374c079b4498c5ff5c412de47bd7",
-    "58d300ff4d3b683ef309115e30c91d128eaba544",
-    "7e43ffc41f202c1f764c1aded0ef079dd7816bc8",
-    "89e4b7bc1f892b62ad73b805159a04b8806960d7",
-    "963be2b95837b1cbafde219674d33a1478d1bf92",
-    "ad9871a7f96dbb4276187a5d05c87f5944a51012",
-    "b4405d2a21573d0bd8c9e04c78327e770f275d08",
-    "b474e0a7063c98b56c39f4c0f1ab348b0196cc2f",
-    "ba72335582a547dc8c7e5a7950d8a8cda684c2a5",
-    "cbf538c44addcf45a7c14380de6dcf7ad6afc06b",
-    "cc934dd7022b649c7a1bf2d60e38f75c7e637aa5",
-    "dbf5366c0a503f35b80f36c00d2943bdd41f9087",
-    "e19fddc6d8b84d903fa422ac8aa44e83f004f560",
-    "e3a975df8d7bd8f33ff1e80111e3808061e57722",
-    "fa82b9a3de9157eefaae02959e9cd9bfa2e0fe74",
-    "fe0b6c55b9d98d34b275e932f419dc527b85f32a"
   ]
 }

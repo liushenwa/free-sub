@@ -5,31 +5,94 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "69.87.200.101",
+      "server": "104.222.245.104",
       "server_port": 20183,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 01 - xiaohe"
     },
     {
       "type": "socks",
+      "server": "217.14.192.183",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "103.234.26.74",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20147,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20202,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 05 - xiaohe"
+    },
+    {
+      "type": "socks",
       "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "192.82.55.118",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇵🇭 菲律宾 (Philippines) 03 - xiaohe"
+      "server": "177.66.43.189",
+      "server_port": 4145,
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "139.100.1.94",
+      "server": "148.230.242.66",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 08 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20003,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 09 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20200,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 10 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "187.87.196.166",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇧🇷 巴西 (Brazil) 11 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "104.222.245.104",
+      "server_port": 20036,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 12 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "194.49.106.50",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇵🇱 波兰 (Poland) 13 - xiaohe"
     },
     {
       "type": "selector",
@@ -37,9 +100,18 @@
       "outbounds": [
         "auto",
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
+        "🇺🇸 美国 (United States) 04 - xiaohe",
+        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 07 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 08 - xiaohe",
+        "🇺🇸 美国 (United States) 09 - xiaohe",
+        "🇺🇸 美国 (United States) 10 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇺🇸 美国 (United States) 12 - xiaohe",
+        "🇵🇱 波兰 (Poland) 13 - xiaohe"
       ]
     },
     {
@@ -47,9 +119,18 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇷🇺 俄罗斯 (Russia) 02 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
+        "🇺🇸 美国 (United States) 04 - xiaohe",
+        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 07 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 08 - xiaohe",
+        "🇺🇸 美国 (United States) 09 - xiaohe",
+        "🇺🇸 美国 (United States) 10 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇺🇸 美国 (United States) 12 - xiaohe",
+        "🇵🇱 波兰 (Poland) 13 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

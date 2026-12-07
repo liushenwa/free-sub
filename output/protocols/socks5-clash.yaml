@@ -4,28 +4,58 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇽 墨西哥 (Mexico) 01 ★★★★☆ 家宽 - xiaohe
-  server: 187.221.128.217
+- name: 🇮🇹 意大利 (Italy) 01 ★★★★☆ 家宽 - xiaohe
+  server: 5.133.99.199
   port: 1080
   udp: true
   type: socks5
-- name: 🇭🇰 中国香港 (Hong Kong) 02 ★★★★☆ 家宽 - xiaohe
-  server: 66.154.112.131
+- name: 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
+  server: 200.205.28.53
   port: 1080
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 03 - xiaohe
-  server: 69.87.200.101
+  server: 104.222.245.104
   port: 20183
   udp: true
   type: socks5
-- name: 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
-  server: 192.82.55.118
+- name: 🇺🇸 美国 (United States) 04 - xiaohe
+  server: 104.222.245.104
+  port: 20147
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 05 - xiaohe
+  server: 104.222.245.104
+  port: 20202
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  server: 148.230.242.66
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  server: 139.100.1.94
+- name: 🇺🇸 美国 (United States) 07 - xiaohe
+  server: 104.222.245.104
+  port: 20003
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 08 - xiaohe
+  server: 104.222.245.104
+  port: 20200
+  udp: true
+  type: socks5
+- name: 🇧🇷 巴西 (Brazil) 09 - xiaohe
+  server: 187.87.196.166
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 10 - xiaohe
+  server: 104.222.245.104
+  port: 20036
+  udp: true
+  type: socks5
+- name: 🇵🇱 波兰 (Poland) 11 - xiaohe
+  server: 194.49.106.50
   port: 1080
   udp: true
   type: socks5
@@ -34,20 +64,32 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇲🇽 墨西哥 (Mexico) 01 ★★★★☆ 家宽 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇮🇹 意大利 (Italy) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
   - 🇺🇸 美国 (United States) 03 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  - 🇺🇸 美国 (United States) 04 - xiaohe
+  - 🇺🇸 美国 (United States) 05 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  - 🇺🇸 美国 (United States) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 08 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 09 - xiaohe
+  - 🇺🇸 美国 (United States) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇽 墨西哥 (Mexico) 01 ★★★★☆ 家宽 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇮🇹 意大利 (Italy) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
   - 🇺🇸 美国 (United States) 03 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  - 🇺🇸 美国 (United States) 04 - xiaohe
+  - 🇺🇸 美国 (United States) 05 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  - 🇺🇸 美国 (United States) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 08 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 09 - xiaohe
+  - 🇺🇸 美国 (United States) 10 - xiaohe
+  - 🇵🇱 波兰 (Poland) 11 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -1,48 +1,44 @@
 {
-  "generated_at": "2026-12-06T22:41:35.168455+00:00",
-  "raw_sources_nodes": 5321,
-  "parsed_candidates": 5151,
-  "tested_candidates": 2512,
-  "test_results": 421,
-  "final_nodes": 5,
-  "residential_nodes": 0,
-  "non_residential_nodes": 5,
+  "generated_at": "2026-12-07T05:38:26.316715+00:00",
+  "raw_sources_nodes": 5701,
+  "parsed_candidates": 5404,
+  "tested_candidates": 4115,
+  "test_results": 655,
+  "final_nodes": 6,
+  "residential_nodes": 2,
+  "non_residential_nodes": 4,
   "precheck_stats": {
-    "passed": 1137,
-    "deferred": 1375,
-    "deferred_to_residential": 0,
+    "passed": 1568,
+    "deferred": 2547,
+    "deferred_to_residential": 1,
     "deferred_to_nonresidential": 0,
-    "deferred_residential_selection_rate": 0.0,
+    "deferred_residential_selection_rate": 0.04,
     "deferred_nonresidential_selection_rate": 0.0,
-    "deferred_to_final_selection": 0,
-    "deferred_final_selection_rate": 0.0,
-    "residential_share_of_final": 0,
+    "deferred_to_final_selection": 1,
+    "deferred_final_selection_rate": 0.04,
+    "residential_share_of_final": 50.0,
     "nonresidential_share_of_final": 0.0
   },
-  "new_nodes": 4,
-  "disappeared_nodes": 9,
+  "new_nodes": 5,
+  "disappeared_nodes": 4,
   "protocol_stats": {
     "socks": {
-      "tested": 421,
-      "success": 163,
-      "success_rate": 38.7
+      "tested": 655,
+      "success": 183,
+      "success_rate": 27.9
     }
   },
   "new_node_ids": [
+    "035bdd1db7aea7b34254770b843d87b99ffcd703",
+    "2fba344c3be451c7f89e0d6473a25626a30c9a2f",
+    "598f924a5a38c33c02688f4e31eef9674459ec0e",
+    "9e5ce38f5898c9d639945ff97c7b8597cd418b0d",
+    "f0774b6c138a6bfcd2eee6235e1f7c6daef6b8c6"
+  ],
+  "disappeared_node_ids": [
     "526f28f6ce2bf311bf8b0cf4967c17163566d44e",
     "c7c9e6c5ff52f554c80b0a077ef37c4a60db2a31",
     "f4603b2faedf64eab7a57497a24934c981a96e34",
     "fc987745a1edbf0a7fc52a8f53109726c1ac7736"
-  ],
-  "disappeared_node_ids": [
-    "230ecfd277d229d9c34efc31a4bd848e19d44b7e",
-    "2fba344c3be451c7f89e0d6473a25626a30c9a2f",
-    "356ddb6cd915ba7fe32dcc7ce4e6306a861673d1",
-    "963be2b95837b1cbafde219674d33a1478d1bf92",
-    "9998e9eebb466e6edc4209d4449c0d4079636b8b",
-    "9ade55384d8c0643fbb1a4238be92305a431eadf",
-    "a792469c290fa8123e7a87cea752f2c48b191ff8",
-    "b04d168befbef2f2ba0cab4d76cc5454fff3aae2",
-    "dfbb01fd7b69d3c5c33370c294aa16ec54ee9034"
   ]
 }

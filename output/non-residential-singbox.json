@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20014,
+      "server": "69.87.200.101",
+      "server_port": 20183,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 01 - xiaohe"
     },
@@ -19,24 +19,17 @@
     },
     {
       "type": "socks",
-      "server": "202.44.106.141",
+      "server": "192.82.55.118",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
+      "tag": "🇵🇭 菲律宾 (Philippines) 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "46.33.34.225",
+      "server": "139.100.1.94",
       "server_port": 1080,
       "version": "5",
       "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "205.209.66.105",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇸🇾 SY 05 - xiaohe"
     },
     {
       "type": "selector",
@@ -45,9 +38,8 @@
         "auto",
         "🇺🇸 美国 (United States) 01 - xiaohe",
         "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
-        "🇸🇾 SY 05 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
       ]
     },
     {
@@ -56,9 +48,8 @@
       "outbounds": [
         "🇺🇸 美国 (United States) 01 - xiaohe",
         "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
-        "🇸🇾 SY 05 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

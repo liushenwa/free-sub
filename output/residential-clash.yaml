@@ -3,51 +3,16 @@ socks-port: 7891
 allow-lan: true
 mode: rule
 log-level: info
-proxies:
-- name: 🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 192.154.208.112
-  port: 9000
-  udp: true
-  type: socks4
-- name: 🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe
-  server: 183.88.240.139
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 03 ★★★★☆ 家宽 - xiaohe
-  server: 45.115.115.37
-  port: 9090
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 04 ★★★★☆ 家宽 - xiaohe
-  server: 200.205.28.53
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇹 意大利 (Italy) 05 ★★★★☆ 家宽 - xiaohe
-  server: 5.133.99.199
-  port: 1080
-  udp: true
-  type: socks5
+proxies: []
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇹 意大利 (Italy) 05 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
-  proxies:
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇹 意大利 (Italy) 05 ★★★★☆ 家宽 - xiaohe
+  proxies: []
 rules:
 - MATCH,PROXIES

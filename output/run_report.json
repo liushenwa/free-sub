@@ -1,57 +1,43 @@
 {
-  "generated_at": "2026-12-08T09:24:50.728387+00:00",
-  "raw_sources_nodes": 5174,
-  "parsed_candidates": 4964,
-  "tested_candidates": 4527,
-  "test_results": 647,
-  "final_nodes": 8,
+  "generated_at": "2026-12-08T22:59:40.009678+00:00",
+  "raw_sources_nodes": 5212,
+  "parsed_candidates": 5026,
+  "tested_candidates": 2672,
+  "test_results": 414,
+  "final_nodes": 4,
   "residential_nodes": 0,
-  "non_residential_nodes": 8,
+  "non_residential_nodes": 4,
   "precheck_stats": {
-    "passed": 1889,
-    "deferred": 2638,
+    "passed": 1213,
+    "deferred": 1459,
     "deferred_to_residential": 0,
-    "deferred_to_nonresidential": 2,
+    "deferred_to_nonresidential": 0,
     "deferred_residential_selection_rate": 0.0,
-    "deferred_nonresidential_selection_rate": 0.08,
-    "deferred_to_final_selection": 2,
-    "deferred_final_selection_rate": 0.08,
+    "deferred_nonresidential_selection_rate": 0.0,
+    "deferred_to_final_selection": 0,
+    "deferred_final_selection_rate": 0.0,
     "residential_share_of_final": 0,
-    "nonresidential_share_of_final": 25.0
+    "nonresidential_share_of_final": 0.0
   },
-  "new_nodes": 6,
-  "disappeared_nodes": 16,
+  "new_nodes": 2,
+  "disappeared_nodes": 6,
   "protocol_stats": {
     "socks": {
-      "tested": 647,
-      "success": 127,
-      "success_rate": 19.6
+      "tested": 414,
+      "success": 95,
+      "success_rate": 22.9
     }
   },
   "new_node_ids": [
+    "1115a5fe1ae16bcf6d200393d6137627e31673fb",
+    "1ffb1ff071032d118b0d08a3c666202041ff5f22"
+  ],
+  "disappeared_node_ids": [
+    "4536d76f9796fd041730edcdfbb865e181a798d9",
     "4c5bfa26afa419515aa4e506a8eb0c95614d0384",
     "526f28f6ce2bf311bf8b0cf4967c17163566d44e",
     "802e90a513efaf924e4535b76069019917c70ebe",
     "963be2b95837b1cbafde219674d33a1478d1bf92",
-    "bf14a0f18fe493f203623c5bf2ace233172220fe",
     "fad3e63bbae0db7fd9926708535bddbd2f7da655"
-  ],
-  "disappeared_node_ids": [
-    "17d7b399f67cb0e1a0b0293ad8badad8a6142618",
-    "2d323aff6c89afbfcbac3700b3510dd41610754d",
-    "3210d006f1f437e3b3191e263b00f7033d236bc2",
-    "356ddb6cd915ba7fe32dcc7ce4e6306a861673d1",
-    "402c0464c1d0ceddb1818fb0ee81cd7b67d0fc15",
-    "58d300ff4d3b683ef309115e30c91d128eaba544",
-    "8b833fdcfe69a9fd87c1f547d74e4af1d261a8eb",
-    "98723398fd3d59bd0bc9924fbbfc1e82e5f5580c",
-    "9ade55384d8c0643fbb1a4238be92305a431eadf",
-    "c1dc2280beca6246ee59a498605c792d52bf8eec",
-    "d8a30e6dda4603bba2be239a0249241586f63759",
-    "daaea90d542c2dca537578a79e485149c1a668d5",
-    "dd1f7325ad91fdce09a84b3d6afd05458f278444",
-    "dfbb01fd7b69d3c5c33370c294aa16ec54ee9034",
-    "e19fddc6d8b84d903fa422ac8aa44e83f004f560",
-    "ed89bc8b7dcf5e9b845af1074043b7b1726c1d2c"
   ]
 }

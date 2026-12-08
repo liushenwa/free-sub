@@ -5,78 +5,51 @@
   "outbounds": [
     {
       "type": "socks",
+      "server": "36.90.222.30",
+      "server_port": 4153,
+      "version": "4",
+      "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "177.92.78.138",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
       "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "188.132.150.252",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.234.26.74",
-      "server_port": 1080,
-      "version": "4",
       "tag": "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "205.209.66.105",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇸🇾 SY 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "170.80.221.192",
-      "server_port": 4153,
-      "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.167.172.233",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇮🇳 印度 (India) 06 - xiaohe"
     },
     {
       "type": "socks",
       "server": "103.167.170.124",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
+      "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
         "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
-        "🇸🇾 SY 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇮🇳 印度 (India) 06 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
         "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe",
-        "🇸🇾 SY 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇮🇳 印度 (India) 06 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
+        "🇮🇩 印尼 (Indonesia) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

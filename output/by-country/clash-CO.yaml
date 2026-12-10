@@ -5,15 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe
-  server: 177.253.247.130
+  server: 177.253.103.74
   port: 1080
   udp: true
   type: socks5
 - name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
-  server: 177.253.231.138
+  server: 177.253.178.210
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

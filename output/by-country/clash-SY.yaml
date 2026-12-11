@@ -4,29 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇾 LY 01 - xiaohe
-  server: 102.38.6.153
+- name: 🇸🇾 SY 01 - xiaohe
+  server: 178.253.99.88
   port: 1080
   udp: true
-  type: socks4
-- name: 🇱🇾 LY 02 - xiaohe
-  server: 102.38.6.149
-  port: 1080
-  udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇾 LY 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
+  - 🇸🇾 SY 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇾 LY 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
+  - 🇸🇾 SY 01 - xiaohe
 rules:
 - MATCH,PROXIES

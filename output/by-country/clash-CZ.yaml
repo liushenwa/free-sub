@@ -5,12 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaohe
+  server: 37.44.209.68
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
   server: 176.62.226.36
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 176.62.229.96
+- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
+  server: 213.29.3.173
   port: 1080
   udp: true
   type: socks5
@@ -21,6 +26,7 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -28,5 +34,6 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 rules:
 - MATCH,PROXIES

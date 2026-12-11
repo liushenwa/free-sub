@@ -5,51 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20200,
+      "server": "69.87.200.101",
+      "server_port": 20141,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20004,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20058,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20079,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe",
-        "🇺🇸 美国 (United States) 04 - xiaohe"
+        "🇺🇸 美国 (United States) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
-        "🇺🇸 美国 (United States) 03 - xiaohe",
-        "🇺🇸 美国 (United States) 04 - xiaohe"
+        "🇺🇸 美国 (United States) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

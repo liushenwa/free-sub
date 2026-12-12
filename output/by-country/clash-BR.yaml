@@ -5,12 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - xiaohe
+  server: 131.161.68.38
+  port: 35944
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  server: 170.79.176.28
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
   server: 186.233.1.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
-  server: 187.87.196.166
+- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  server: 191.6.118.255
   port: 1080
   udp: true
   type: socks5
@@ -21,6 +31,8 @@ proxy-groups:
   - AUTO
   - 🇧🇷 巴西 (Brazil) 01 - xiaohe
   - 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -28,5 +40,7 @@ proxy-groups:
   proxies:
   - 🇧🇷 巴西 (Brazil) 01 - xiaohe
   - 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
 rules:
 - MATCH,PROXIES

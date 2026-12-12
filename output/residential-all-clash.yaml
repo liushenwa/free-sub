@@ -4,13 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 118.71.190.189
+- name: 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  server: 177.20.182.82
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.49
+- name: 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
+  server: 47.247.129.218
   port: 1080
   udp: true
   type: socks5
@@ -19,14 +19,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

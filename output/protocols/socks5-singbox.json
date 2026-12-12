@@ -5,96 +5,78 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "47.247.129.218",
+      "server": "72.201.133.73",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20079,
+      "server": "177.253.163.98",
+      "server_port": 1080,
       "version": "5",
-      "tag": "🇺🇸 美国 (United States) 02 - xiaohe"
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe"
     },
     {
       "type": "socks",
       "server": "104.222.245.104",
-      "server_port": 20003,
+      "server_port": 20095,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20167,
+      "server": "104.222.242.132",
+      "server_port": 20171,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20191,
+      "server": "194.49.106.50",
+      "server_port": 1080,
       "version": "5",
-      "tag": "🇺🇸 美国 (United States) 05 - xiaohe"
+      "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20200,
+      "server": "104.222.242.132",
+      "server_port": 20167,
       "version": "5",
       "tag": "🇺🇸 美国 (United States) 06 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "191.6.118.255",
-      "server_port": 1080,
+      "server": "123.0.24.154",
+      "server_port": 9090,
       "version": "5",
-      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20202,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 08 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20002,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 09 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
+        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe",
         "🇺🇸 美国 (United States) 03 - xiaohe",
         "🇺🇸 美国 (United States) 04 - xiaohe",
-        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇵🇱 波兰 (Poland) 05 - xiaohe",
         "🇺🇸 美国 (United States) 06 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 07 - xiaohe",
-        "🇺🇸 美国 (United States) 08 - xiaohe",
-        "🇺🇸 美国 (United States) 09 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇺🇸 美国 (United States) 02 - xiaohe",
+        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe",
         "🇺🇸 美国 (United States) 03 - xiaohe",
         "🇺🇸 美国 (United States) 04 - xiaohe",
-        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇵🇱 波兰 (Poland) 05 - xiaohe",
         "🇺🇸 美国 (United States) 06 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 07 - xiaohe",
-        "🇺🇸 美国 (United States) 08 - xiaohe",
-        "🇺🇸 美国 (United States) 09 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

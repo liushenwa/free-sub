@@ -4,14 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇴 DO 01 - xiaohe
-  server: 190.110.35.60
+- name: 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  server: 183.88.240.139
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇱🇾 LY 02 - xiaohe
+  server: 102.38.6.149
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
-  server: 177.253.178.210
+- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
+  server: 176.62.237.44
   port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇱 波兰 (Poland) 04 - xiaohe
+  server: 31.42.2.113
+  port: 5678
   udp: true
   type: socks4
 proxy-groups:
@@ -19,14 +29,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇴 DO 01 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇱🇾 LY 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
+  - 🇵🇱 波兰 (Poland) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇴 DO 01 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇱🇾 LY 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
+  - 🇵🇱 波兰 (Poland) 04 - xiaohe
 rules:
 - MATCH,PROXIES

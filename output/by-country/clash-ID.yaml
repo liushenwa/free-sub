@@ -5,17 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
+  server: 103.136.160.105
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
   server: 103.102.13.107
   port: 8080
   udp: true
   type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 02 - xiaohe
-  server: 103.167.170.124
-  port: 1080
-  udp: true
-  type: socks4
 - name: 🇮🇩 印尼 (Indonesia) 03 - xiaohe
-  server: 103.136.244.193
+  server: 103.136.161.57
   port: 1080
   udp: true
   type: socks4

@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇴 DO 01 - xiaohe
-  server: 190.110.35.60
+  server: 186.150.78.87
   port: 1080
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

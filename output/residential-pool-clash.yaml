@@ -4,12 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
+- name: 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+  server: 183.98.112.223
+  port: 1080
   udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  type: socks5
+- name: 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
+  server: 190.218.74.74
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
+  server: 190.218.162.253
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
   server: 177.20.182.82
   port: 1080
   udp: true
@@ -19,14 +29,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

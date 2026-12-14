@@ -5,42 +5,51 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "190.110.35.60",
+      "server": "102.38.6.149",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇩🇴 DO 01 - xiaohe"
+      "tag": "🇱🇾 LY 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "177.253.178.210",
+      "server": "176.62.237.44",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe"
+      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "194.44.116.121",
+      "server": "31.42.2.113",
+      "server_port": 5678,
+      "version": "4",
+      "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "178.253.99.48",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
+      "version": "4",
+      "tag": "🇸🇾 SY 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇴 DO 01 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
+        "🇱🇾 LY 01 - xiaohe",
+        "🇨🇿 捷克 (Czech) 02 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 - xiaohe",
+        "🇸🇾 SY 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇴 DO 01 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
+        "🇱🇾 LY 01 - xiaohe",
+        "🇨🇿 捷克 (Czech) 02 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 - xiaohe",
+        "🇸🇾 SY 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

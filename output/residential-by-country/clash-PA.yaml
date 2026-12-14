@@ -5,11 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  server: 190.218.74.74
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
   server: 190.218.162.253
   port: 1080
   udp: true
@@ -20,13 +15,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

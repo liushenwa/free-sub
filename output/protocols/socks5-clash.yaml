@@ -5,77 +5,57 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  server: 190.218.74.74
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
-  server: 183.98.112.223
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
   server: 190.218.162.253
   port: 1080
   udp: true
   type: socks5
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  server: 185.215.247.132
-  port: 8443
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 05 - xiaohe
-  server: 180.93.202.202
+- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  server: 200.114.67.49
   port: 1080
   udp: true
   type: socks5
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: 178.205.98.80
+- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  server: 31.128.185.98
   port: 1080
   udp: true
   type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 07 - xiaohe
-  server: 189.237.5.88
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  server: 178.210.132.251
   port: 1080
   udp: true
   type: socks5
-- name: 🇩🇴 DO 08 - xiaohe
-  server: 186.150.78.87
+- name: 🇦🇿 阿塞拜疆 (Azerbaijan) 05 - xiaohe
+  server: 85.132.42.228
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 09 - xiaohe
-  server: 144.168.125.135
-  port: 20167
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  server: 82.144.219.59
+  port: 1080
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 10 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 95.174.104.9
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 08 - xiaohe
   server: 104.222.245.104
-  port: 20119
-  udp: true
-  type: socks5
-- name: 🇷🇴 罗马尼亚 (Romania) 11 - xiaohe
-  server: 81.196.198.208
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 12 - xiaohe
-  server: 104.222.242.132
-  port: 20171
-  udp: true
-  type: socks5
-- name: 🇨🇿 捷克 (Czech) 13 - xiaohe
-  server: 151.249.105.106
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 14 - xiaohe
-  server: 104.222.242.132
   port: 20021
   udp: true
   type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 15 - xiaohe
-  server: 177.253.163.98
+- name: 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
+  server: 139.100.18.39
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 10 - xiaohe
+  server: 172.80.122.55
+  port: 20118
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
+  server: 195.69.186.123
   port: 1080
   udp: true
   type: socks5
@@ -85,39 +65,31 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 07 - xiaohe
-  - 🇩🇴 DO 08 - xiaohe
-  - 🇺🇸 美国 (United States) 09 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇦🇿 阿塞拜疆 (Azerbaijan) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 08 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
   - 🇺🇸 美国 (United States) 10 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 11 - xiaohe
-  - 🇺🇸 美国 (United States) 12 - xiaohe
-  - 🇨🇿 捷克 (Czech) 13 - xiaohe
-  - 🇺🇸 美国 (United States) 14 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 15 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇰🇷 韩国 (South Korea) 02 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 05 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 07 - xiaohe
-  - 🇩🇴 DO 08 - xiaohe
-  - 🇺🇸 美国 (United States) 09 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇦🇿 阿塞拜疆 (Azerbaijan) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇺🇸 美国 (United States) 08 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
   - 🇺🇸 美国 (United States) 10 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 11 - xiaohe
-  - 🇺🇸 美国 (United States) 12 - xiaohe
-  - 🇨🇿 捷克 (Czech) 13 - xiaohe
-  - 🇺🇸 美国 (United States) 14 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 15 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 11 - xiaohe
 rules:
 - MATCH,PROXIES

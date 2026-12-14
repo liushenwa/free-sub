@@ -10,10 +10,10 @@ proxies:
   udp: true
   type: socks4
 - name: 🇨🇿 捷克 (Czech) 02 - xiaohe
-  server: 151.249.105.106
+  server: 176.62.226.36
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

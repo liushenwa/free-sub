@@ -4,43 +4,78 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  server: 190.218.162.253
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
+- name: 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
   server: 43.129.191.86
   port: 1080
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 03 - xiaohe
-  server: 180.93.202.202
+- name: 🇺🇸 美国 (United States) 02 - xiaohe
+  server: 104.222.242.132
+  port: 20209
+  udp: true
+  type: socks5
+- name: 🇮🇹 意大利 (Italy) 03 - xiaohe
+  server: 80.68.183.166
   port: 1080
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 04 - xiaohe
-  server: 144.168.125.135
-  port: 20159
+  server: 104.222.242.132
+  port: 20124
   udp: true
   type: socks5
-- name: 🇺🇸 美国 (United States) 05 - xiaohe
-  server: 172.80.117.43
-  port: 20058
+- name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
+  server: 123.253.63.117
+  port: 1084
   udp: true
   type: socks5
-- name: 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
-  server: 77.76.158.243
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
+  server: 223.254.131.51
+  port: 10802
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  server: 194.44.116.121
   port: 1080
   udp: true
   type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
-  server: 177.253.178.210
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  server: 123.253.63.128
+  port: 1086
+  udp: true
+  type: socks5
+- name: 🇲🇰 MK 09 - xiaohe
+  server: 62.162.197.140
   port: 1080
   udp: true
   type: socks5
-- name: 🇳🇮 NI 08 - xiaohe
-  server: 170.80.16.69
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
+  server: 200.222.229.31
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 11 - xiaohe
+  server: 104.222.245.109
+  port: 20169
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 12 - xiaohe
+  server: 42.118.158.223
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇮🇩 印尼 (Indonesia) 13 - xiaohe
+  server: 125.163.148.129
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 14 - xiaohe
+  server: 148.230.249.245
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇪 肯尼亚 (Kenya) 15 - xiaohe
+  server: 41.72.199.210
   port: 1080
   udp: true
   type: socks5
@@ -49,26 +84,40 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
+  - 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇮🇹 意大利 (Italy) 03 - xiaohe
   - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇺🇸 美国 (United States) 05 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
-  - 🇳🇮 NI 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇲🇰 MK 09 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
+  - 🇺🇸 美国 (United States) 11 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 12 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 14 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 15 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
+  - 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 - xiaohe
+  - 🇮🇹 意大利 (Italy) 03 - xiaohe
   - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇺🇸 美国 (United States) 05 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
-  - 🇳🇮 NI 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇲🇰 MK 09 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 10 - xiaohe
+  - 🇺🇸 美国 (United States) 11 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 12 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 13 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 14 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 15 - xiaohe
 rules:
 - MATCH,PROXIES

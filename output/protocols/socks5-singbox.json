@@ -5,177 +5,87 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "47.247.131.166",
+      "server": "190.218.162.253",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "152.249.238.32",
+      "server": "43.129.191.86",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "62.162.197.140",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇲🇰 MK 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "104.222.245.104",
-      "server_port": 20089,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "128.201.229.215",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "69.87.200.101",
-      "server_port": 20038,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 06 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "212.112.115.242",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇰🇬 KG 07 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "177.253.178.210",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "46.160.90.7",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "144.168.118.11",
-      "server_port": 20106,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 10 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.125.148.219",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇵🇭 菲律宾 (Philippines) 11 - xiaohe"
+      "tag": "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
       "server": "180.93.202.202",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇻🇳 越南 (Vietnam) 12 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "166.108.136.193",
-      "server_port": 1080,
+      "server": "144.168.125.135",
+      "server_port": 20159,
       "version": "5",
-      "tag": "🇫🇷 法国 (France) 13 - xiaohe"
+      "tag": "🇺🇸 美国 (United States) 04 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "85.187.5.96",
-      "server_port": 1080,
+      "server": "172.80.117.43",
+      "server_port": 20058,
       "version": "5",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe"
+      "tag": "🇺🇸 美国 (United States) 05 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "202.166.205.232",
+      "server": "77.76.158.243",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇳🇵 尼泊尔 (Nepal) 15 - xiaohe"
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "177.253.178.210",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe"
     },
     {
       "type": "socks",
       "server": "170.80.16.69",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇳🇮 NI 16 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "178.253.103.255",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇸🇾 SY 17 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "104.222.242.132",
-      "server_port": 20001,
-      "version": "5",
-      "tag": "🇺🇸 美国 (United States) 18 - xiaohe"
+      "tag": "🇳🇮 NI 08 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇲🇰 MK 03 - xiaohe",
+        "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 - xiaohe",
         "🇺🇸 美国 (United States) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇺🇸 美国 (United States) 06 - xiaohe",
-        "🇰🇬 KG 07 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe",
-        "🇺🇸 美国 (United States) 10 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 11 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 12 - xiaohe",
-        "🇫🇷 法国 (France) 13 - xiaohe",
-        "🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 15 - xiaohe",
-        "🇳🇮 NI 16 - xiaohe",
-        "🇸🇾 SY 17 - xiaohe",
-        "🇺🇸 美国 (United States) 18 - xiaohe"
+        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe",
+        "🇳🇮 NI 08 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇲🇰 MK 03 - xiaohe",
+        "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 - xiaohe",
         "🇺🇸 美国 (United States) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe",
-        "🇺🇸 美国 (United States) 06 - xiaohe",
-        "🇰🇬 KG 07 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe",
-        "🇺🇸 美国 (United States) 10 - xiaohe",
-        "🇵🇭 菲律宾 (Philippines) 11 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 12 - xiaohe",
-        "🇫🇷 法国 (France) 13 - xiaohe",
-        "🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 15 - xiaohe",
-        "🇳🇮 NI 16 - xiaohe",
-        "🇸🇾 SY 17 - xiaohe",
-        "🇺🇸 美国 (United States) 18 - xiaohe"
+        "🇺🇸 美国 (United States) 05 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe",
+        "🇳🇮 NI 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

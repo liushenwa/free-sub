@@ -4,94 +4,44 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
-  server: 47.247.131.166
+- name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  server: 190.218.162.253
   port: 1080
   udp: true
   type: socks5
-- name: 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  server: 152.249.238.32
+- name: 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
+  server: 43.129.191.86
   port: 1080
   udp: true
   type: socks5
-- name: 🇲🇰 MK 03 - xiaohe
-  server: 62.162.197.140
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 04 - xiaohe
-  server: 104.222.245.104
-  port: 20089
-  udp: true
-  type: socks5
-- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  server: 128.201.229.215
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 06 - xiaohe
-  server: 69.87.200.101
-  port: 20038
-  udp: true
-  type: socks5
-- name: 🇰🇬 KG 07 - xiaohe
-  server: 212.112.115.242
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
-  server: 177.253.178.210
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  server: 46.160.90.7
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 10 - xiaohe
-  server: 144.168.118.11
-  port: 20106
-  udp: true
-  type: socks5
-- name: 🇵🇭 菲律宾 (Philippines) 11 - xiaohe
-  server: 103.125.148.219
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 12 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 03 - xiaohe
   server: 180.93.202.202
   port: 1080
   udp: true
   type: socks5
-- name: 🇫🇷 法国 (France) 13 - xiaohe
-  server: 166.108.136.193
+- name: 🇺🇸 美国 (United States) 04 - xiaohe
+  server: 144.168.125.135
+  port: 20159
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 05 - xiaohe
+  server: 172.80.117.43
+  port: 20058
+  udp: true
+  type: socks5
+- name: 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
+  server: 77.76.158.243
   port: 1080
   udp: true
   type: socks5
-- name: 🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe
-  server: 85.187.5.96
+- name: 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  server: 177.253.178.210
   port: 1080
   udp: true
   type: socks5
-- name: 🇳🇵 尼泊尔 (Nepal) 15 - xiaohe
-  server: 202.166.205.232
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇳🇮 NI 16 - xiaohe
+- name: 🇳🇮 NI 08 - xiaohe
   server: 170.80.16.69
   port: 1080
-  udp: true
-  type: socks5
-- name: 🇸🇾 SY 17 - xiaohe
-  server: 178.253.103.255
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 18 - xiaohe
-  server: 104.222.242.132
-  port: 20001
   udp: true
   type: socks5
 proxy-groups:
@@ -99,46 +49,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇲🇰 MK 03 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
   - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  - 🇺🇸 美国 (United States) 06 - xiaohe
-  - 🇰🇬 KG 07 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  - 🇺🇸 美国 (United States) 10 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 11 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 12 - xiaohe
-  - 🇫🇷 法国 (France) 13 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 15 - xiaohe
-  - 🇳🇮 NI 16 - xiaohe
-  - 🇸🇾 SY 17 - xiaohe
-  - 🇺🇸 美国 (United States) 18 - xiaohe
+  - 🇺🇸 美国 (United States) 05 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  - 🇳🇮 NI 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇳 印度 (India) 01 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★☆ 家宽 - xiaohe
-  - 🇲🇰 MK 03 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 - xiaohe
   - 🇺🇸 美国 (United States) 04 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  - 🇺🇸 美国 (United States) 06 - xiaohe
-  - 🇰🇬 KG 07 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 08 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 09 - xiaohe
-  - 🇺🇸 美国 (United States) 10 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 11 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 12 - xiaohe
-  - 🇫🇷 法国 (France) 13 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 14 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 15 - xiaohe
-  - 🇳🇮 NI 16 - xiaohe
-  - 🇸🇾 SY 17 - xiaohe
-  - 🇺🇸 美国 (United States) 18 - xiaohe
+  - 🇺🇸 美国 (United States) 05 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe
+  - 🇳🇮 NI 08 - xiaohe
 rules:
 - MATCH,PROXIES

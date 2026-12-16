@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
-  server: 202.166.205.232
+  server: 103.180.240.54
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

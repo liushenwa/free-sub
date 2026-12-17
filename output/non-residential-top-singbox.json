@@ -5,60 +5,51 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "31.14.207.2",
+      "server": "148.230.185.171",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇪🇸 西班牙 (Spain) 01 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "45.70.28.64",
+      "server": "170.80.16.67",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe"
+      "tag": "🇳🇮 NI 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "82.114.68.218",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇽🇰 XK 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "46.39.252.44",
+      "server": "148.230.146.98",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "170.80.32.223",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe"
+      "server": "57.128.231.218",
+      "server_port": 1005,
+      "version": "5",
+      "tag": "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇪🇸 西班牙 (Spain) 01 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
-        "🇽🇰 XK 03 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
+        "🇳🇮 NI 02 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
+        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇪🇸 西班牙 (Spain) 01 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
-        "🇽🇰 XK 03 - xiaohe",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 05 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
+        "🇳🇮 NI 02 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
+        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

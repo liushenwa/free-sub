@@ -5,24 +5,33 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "192.82.55.118",
+      "server": "27.110.168.74",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "27.110.158.162",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+      "tag": "🇵🇭 菲律宾 (Philippines) 02 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe"
+        "🇵🇭 菲律宾 (Philippines) 01 - xiaohe",
+        "🇵🇭 菲律宾 (Philippines) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

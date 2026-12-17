@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "176.62.237.44",
+      "server": "86.101.58.81",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe"
+      "tag": "🇭🇺 匈牙利 (Hungary) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇭🇺 匈牙利 (Hungary) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

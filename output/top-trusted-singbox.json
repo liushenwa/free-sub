@@ -5,33 +5,60 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "103.18.47.79",
-      "server_port": 4145,
-      "version": "4",
-      "tag": "🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
       "server": "31.14.207.2",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇪🇸 西班牙 (Spain) 02 - xiaohe"
+      "tag": "🇪🇸 西班牙 (Spain) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "45.70.28.64",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "82.114.68.218",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇽🇰 XK 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "46.39.252.44",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "170.80.32.223",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe",
-        "🇪🇸 西班牙 (Spain) 02 - xiaohe"
+        "🇪🇸 西班牙 (Spain) 01 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
+        "🇽🇰 XK 03 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe",
-        "🇪🇸 西班牙 (Spain) 02 - xiaohe"
+        "🇪🇸 西班牙 (Spain) 01 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 - xiaohe",
+        "🇽🇰 XK 03 - xiaohe",
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

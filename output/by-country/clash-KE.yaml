@@ -5,15 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇪 肯尼亚 (Kenya) 01 - xiaohe
-  server: 102.0.42.212
+  server: 102.0.21.158
   port: 1080
   udp: true
   type: socks4
 - name: 🇰🇪 肯尼亚 (Kenya) 02 - xiaohe
-  server: 41.139.241.21
+  server: 102.0.42.212
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

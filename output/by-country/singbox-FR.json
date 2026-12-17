@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "92.62.74.75",
+      "server": "206.124.111.53",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇰🇬 KG 01 - xiaohe"
+      "version": "5",
+      "tag": "🇫🇷 法国 (France) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇬 KG 01 - xiaohe"
+        "🇫🇷 法国 (France) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇬 KG 01 - xiaohe"
+        "🇫🇷 法国 (France) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

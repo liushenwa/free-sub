@@ -5,22 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
-  server: 202.166.211.163
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
   server: 202.166.217.89
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 03 - xiaohe
-  server: 103.180.241.196
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
-  server: 202.166.220.107
   port: 1080
   udp: true
   type: socks4
@@ -30,17 +15,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 03 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇳🇵 尼泊尔 (Nepal) 01 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 03 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,43 +4,43 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 118.71.190.189
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
-  server: 190.218.162.253
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇰🇭 柬埔寨 (Cambodia) 04 ★★★★★ 家宽 - xiaohe
+- name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
   server: 36.37.224.122
   port: 1080
   udp: true
   type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
+  server: 187.223.113.51
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
+  server: 46.242.19.30
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
+  server: 177.20.182.82
+  port: 1080
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇵🇦 PA 02 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

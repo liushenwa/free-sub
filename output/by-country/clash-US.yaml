@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 - xiaohe
-  server: 69.36.63.128
-  port: 1080
+  server: 162.255.108.254
+  port: 5678
   udp: true
   type: socks4
 proxy-groups:

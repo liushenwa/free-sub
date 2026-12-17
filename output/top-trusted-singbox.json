@@ -5,51 +5,42 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "148.230.185.171",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "170.80.16.67",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇳🇮 NI 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "148.230.146.98",
+      "server": "187.223.113.51",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "57.128.231.218",
-      "server_port": 1005,
+      "server": "187.251.226.244",
+      "server_port": 1080,
       "version": "5",
-      "tag": "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.14.207.2",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇪🇸 西班牙 (Spain) 03 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇳🇮 NI 02 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
+        "🇪🇸 西班牙 (Spain) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇳🇮 NI 02 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
+        "🇪🇸 西班牙 (Spain) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

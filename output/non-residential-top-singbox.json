@@ -5,52 +5,31 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "187.251.224.85",
+      "server": "148.230.168.184",
       "server_port": 1080,
-      "version": "4",
+      "version": "5",
       "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "187.251.225.75",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "57.128.231.218",
-      "server_port": 1007,
-      "version": "4",
-      "tag": "🇳🇱 荷兰 (Netherlands) 03 - xiaohe"
     },
     {
       "type": "socks",
       "server": "170.80.16.67",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇳🇮 NI 04 - xiaohe"
+      "tag": "🇳🇮 NI 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "31.14.207.2",
+      "server": "213.6.181.70",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - xiaohe"
+      "tag": "🇵🇸 PS 03 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "148.230.185.171",
+      "server": "177.92.78.138",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 06 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "213.174.0.140",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe"
     },
     {
       "type": "selector",
@@ -58,12 +37,9 @@
       "outbounds": [
         "auto",
         "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 03 - xiaohe",
-        "🇳🇮 NI 04 - xiaohe",
-        "🇪🇸 西班牙 (Spain) 05 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
+        "🇳🇮 NI 02 - xiaohe",
+        "🇵🇸 PS 03 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 04 - xiaohe"
       ]
     },
     {
@@ -71,12 +47,9 @@
       "tag": "auto",
       "outbounds": [
         "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 03 - xiaohe",
-        "🇳🇮 NI 04 - xiaohe",
-        "🇪🇸 西班牙 (Spain) 05 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
+        "🇳🇮 NI 02 - xiaohe",
+        "🇵🇸 PS 03 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,27 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  server: 187.251.224.85
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  server: 187.251.225.75
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 148.230.185.171
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  server: 148.230.225.64
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
   server: 148.230.168.184
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
+  server: 148.230.146.98
   port: 1080
   udp: true
   type: socks5
@@ -36,9 +21,6 @@ proxy-groups:
   - AUTO
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,8 +28,5 @@ proxy-groups:
   proxies:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
 rules:
 - MATCH,PROXIES

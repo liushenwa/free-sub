@@ -4,24 +4,19 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
+- name: 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  server: 124.41.228.156
+  port: 1080
   udp: true
   type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
-  server: 187.223.113.51
+- name: 🇰🇪 肯尼亚 (Kenya) 02 ★★★★★ 移动家宽 - xiaohe
+  server: 102.0.44.130
   port: 1080
   udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
-  server: 118.71.94.117
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
-  server: 85.153.171.121
-  port: 1080
+  type: socks4
+- name: 🇪🇸 西班牙 (Spain) 03 ★★★★☆ 家宽 - xiaohe
+  server: 45.150.33.190
+  port: 10001
   udp: true
   type: socks5
 proxy-groups:
@@ -29,18 +24,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 02 ★★★★★ 移动家宽 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 03 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 02 ★★★★★ 移动家宽 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 03 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

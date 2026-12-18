@@ -4,14 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
-  server: 177.20.182.82
+- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 37455
+  udp: true
+  type: socks5
+- name: 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
+  server: 124.41.228.156
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
-  server: 45.71.109.152
+- name: 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  server: 187.223.113.51
   port: 1080
+  udp: true
+  type: socks5
+- name: 🇲🇹 马耳他 (Malta) 04 ★★★★☆ 家宽 - xiaohe
+  server: 213.165.184.135
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 ★★★★☆ 家宽 - xiaohe
+  server: 45.150.33.190
+  port: 10001
   udp: true
   type: socks5
 proxy-groups:
@@ -19,14 +34,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇲🇹 马耳他 (Malta) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 05 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇲🇹 马耳他 (Malta) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 05 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

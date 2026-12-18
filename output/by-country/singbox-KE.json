@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "79.98.32.110",
+      "server": "197.232.45.21",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+      "version": "5",
+      "tag": "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

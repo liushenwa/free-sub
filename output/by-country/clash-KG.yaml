@@ -4,8 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇴 DO 01 - xiaohe
-  server: 190.110.35.60
+- name: 🇰🇬 KG 01 - xiaohe
+  server: 212.112.115.211
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇬 KG 02 - xiaohe
+  server: 212.112.106.210
   port: 1080
   udp: true
   type: socks4
@@ -14,12 +19,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇴 DO 01 - xiaohe
+  - 🇰🇬 KG 01 - xiaohe
+  - 🇰🇬 KG 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇴 DO 01 - xiaohe
+  - 🇰🇬 KG 01 - xiaohe
+  - 🇰🇬 KG 02 - xiaohe
 rules:
 - MATCH,PROXIES

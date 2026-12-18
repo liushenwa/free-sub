@@ -4,44 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "socks",
-      "server": "148.230.168.184",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "170.80.16.67",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇳🇮 NI 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "213.6.181.70",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇵🇸 PS 03 - xiaohe"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
-        "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇳🇮 NI 02 - xiaohe",
-        "🇵🇸 PS 03 - xiaohe"
+        "auto"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
-      "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇳🇮 NI 02 - xiaohe",
-        "🇵🇸 PS 03 - xiaohe"
-      ],
+      "outbounds": [],
       "url": "https://www.gstatic.com/generate_204"
     },
     {

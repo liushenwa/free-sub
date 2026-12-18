@@ -4,53 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
-  server: 36.37.224.122
-  port: 1080
+- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
+  server: 103.18.47.79
+  port: 4145
   udp: true
-  type: socks5
+  type: socks4
 - name: 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
   server: 187.223.113.51
   port: 1080
   udp: true
   type: socks5
-- name: 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
-  server: 46.242.19.30
+- name: 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  server: 118.71.94.117
   port: 1080
   udp: true
   type: socks5
-- name: 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
-  server: 177.20.182.82
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
-  server: 1.10.186.131
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  server: 116.106.136.205
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★☆ 家宽 - xiaohe
-  server: 111.118.152.207
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 08 ★★★★☆ 家宽 - xiaohe
-  server: 187.221.140.233
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe
-  server: 45.115.115.37
-  port: 9090
-  udp: true
-  type: socks4
-- name: 🇷🇺 俄罗斯 (Russia) 10 ★★★★☆ 家宽 - xiaohe
-  server: 95.47.174.113
+- name: 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
+  server: 85.153.171.121
   port: 1080
   udp: true
   type: socks5
@@ -59,30 +29,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 10 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 ★★★★★ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 04 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 10 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 04 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

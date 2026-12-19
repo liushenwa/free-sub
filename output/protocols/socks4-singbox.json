@@ -5,105 +5,87 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "200.114.67.27",
+      "server": "177.20.182.82",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "124.41.228.156",
+      "server": "202.5.37.29",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "148.230.225.64",
+      "server": "92.62.74.75",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "176.62.237.44",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇿 捷克 (Czech) 04 - xiaohe"
+      "tag": "🇰🇬 KG 03 - xiaohe"
     },
     {
       "type": "socks",
       "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe"
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "103.136.0.76",
-      "server_port": 1080,
+      "server": "103.105.78.132",
+      "server_port": 1093,
       "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe"
+      "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "103.162.46.118",
+      "server": "118.69.176.235",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇮🇳 印度 (India) 07 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 06 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "170.80.16.67",
-      "server_port": 1080,
+      "server": "34.215.163.194",
+      "server_port": 10802,
       "version": "4",
-      "tag": "🇳🇮 NI 08 - xiaohe"
+      "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "170.80.32.223",
-      "server_port": 1080,
+      "server": "193.110.78.15",
+      "server_port": 5678,
       "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 09 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "82.114.68.218",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇽🇰 XK 10 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇨🇿 捷克 (Czech) 04 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe",
-        "🇮🇳 印度 (India) 07 - xiaohe",
-        "🇳🇮 NI 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
-        "🇽🇰 XK 10 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
+        "🇰🇬 KG 03 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-        "🇨🇿 捷克 (Czech) 04 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe",
-        "🇮🇳 印度 (India) 07 - xiaohe",
-        "🇳🇮 NI 08 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 09 - xiaohe",
-        "🇽🇰 XK 10 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
+        "🇰🇬 KG 03 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 - xiaohe",
+        "🇮🇩 印尼 (Indonesia) 07 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

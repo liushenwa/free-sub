@@ -4,54 +4,44 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.27
+- name: 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  server: 177.20.182.82
   port: 1080
   udp: true
   type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  server: 124.41.228.156
+- name: 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  server: 202.5.37.29
   port: 1080
   udp: true
   type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 148.230.225.64
+- name: 🇰🇬 KG 03 - xiaohe
+  server: 92.62.74.75
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇿 捷克 (Czech) 04 - xiaohe
-  server: 176.62.237.44
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
+- name: 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
   server: 103.140.83.101
   port: 4145
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
-  server: 103.136.0.76
+- name: 🇮🇩 印尼 (Indonesia) 05 - xiaohe
+  server: 103.105.78.132
+  port: 1093
+  udp: true
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 06 - xiaohe
+  server: 118.69.176.235
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇳 印度 (India) 07 - xiaohe
-  server: 103.162.46.118
-  port: 1080
+- name: 🇮🇩 印尼 (Indonesia) 07 - xiaohe
+  server: 34.215.163.194
+  port: 10802
   udp: true
   type: socks4
-- name: 🇳🇮 NI 08 - xiaohe
-  server: 170.80.16.67
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 09 - xiaohe
-  server: 170.80.32.223
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇽🇰 XK 10 - xiaohe
-  server: 82.114.68.218
-  port: 1080
+- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
+  server: 193.110.78.15
+  port: 5678
   udp: true
   type: socks4
 proxy-groups:
@@ -59,30 +49,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
-  - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇳🇮 NI 08 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 09 - xiaohe
-  - 🇽🇰 XK 10 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  - 🇰🇬 KG 03 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 07 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇨🇿 捷克 (Czech) 04 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
-  - 🇮🇳 印度 (India) 07 - xiaohe
-  - 🇳🇮 NI 08 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 09 - xiaohe
-  - 🇽🇰 XK 10 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  - 🇰🇬 KG 03 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 05 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 07 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,33 +5,87 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "82.160.138.58",
+      "server": "201.184.186.226",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe"
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "62.80.177.234",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "148.230.168.184",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "187.251.225.75",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇲🇽 墨西哥 (Mexico) 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.14.207.2",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇪🇸 西班牙 (Spain) 05 - xiaohe"
     },
     {
       "type": "socks",
       "server": "82.114.68.218",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇽🇰 XK 02 - xiaohe"
+      "tag": "🇽🇰 XK 06 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "194.44.89.11",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "82.160.138.58",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇵🇱 波兰 (Poland) 08 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 - xiaohe",
-        "🇽🇰 XK 02 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
+        "🇪🇸 西班牙 (Spain) 05 - xiaohe",
+        "🇽🇰 XK 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe",
+        "🇵🇱 波兰 (Poland) 08 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 - xiaohe",
-        "🇽🇰 XK 02 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
+        "🇪🇸 西班牙 (Spain) 05 - xiaohe",
+        "🇽🇰 XK 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe",
+        "🇵🇱 波兰 (Poland) 08 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

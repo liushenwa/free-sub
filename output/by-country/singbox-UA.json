@@ -5,24 +5,96 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "176.122.117.24",
+      "server": "194.44.89.11",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "46.160.89.114",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "213.231.5.20",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "95.46.6.85",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "194.44.130.218",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.128.187.20",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "78.26.220.137",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "194.44.211.141",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "82.144.219.59",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 07 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 08 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 09 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

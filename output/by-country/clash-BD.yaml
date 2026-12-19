@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
+  server: 123.253.0.66
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  server: 101.2.166.41
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
   server: 202.40.179.18
   port: 4145
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
-  server: 163.47.145.59
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
-  server: 103.42.202.190
-  port: 1080
   udp: true
   type: socks4
 proxy-groups:

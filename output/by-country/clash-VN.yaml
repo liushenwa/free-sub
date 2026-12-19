@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 - xiaohe
-  server: 118.69.15.93
+  server: 1.52.252.83
   port: 1080
   udp: true
   type: socks4
@@ -15,10 +15,10 @@ proxies:
   udp: true
   type: socks5
 - name: 🇻🇳 越南 (Vietnam) 03 - xiaohe
-  server: 183.81.51.219
+  server: 222.252.49.24
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

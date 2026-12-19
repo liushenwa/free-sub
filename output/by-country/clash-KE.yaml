@@ -5,7 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇪 肯尼亚 (Kenya) 01 - xiaohe
-  server: 197.232.45.21
+  server: 41.72.197.222
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇪 肯尼亚 (Kenya) 02 - xiaohe
+  server: 41.139.241.21
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇪 肯尼亚 (Kenya) 03 - xiaohe
+  server: 197.232.41.12
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇪 肯尼亚 (Kenya) 04 - xiaohe
+  server: 102.0.22.208
   port: 1080
   udp: true
   type: socks5
@@ -15,11 +30,17 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇰🇪 肯尼亚 (Kenya) 01 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 02 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 03 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇰🇪 肯尼亚 (Kenya) 01 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 02 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 03 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 04 - xiaohe
 rules:
 - MATCH,PROXIES

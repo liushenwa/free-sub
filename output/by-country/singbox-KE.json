@@ -5,51 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "41.72.197.222",
+      "server": "102.0.37.170",
       "server_port": 1080,
-      "version": "5",
+      "version": "4",
       "tag": "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "41.139.241.21",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "197.232.41.12",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "102.0.22.208",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 02 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 03 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 04 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 02 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 03 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 04 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,31 +5,31 @@
   "outbounds": [
     {
       "type": "socks",
+      "server": "200.114.67.27",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
       "server": "62.80.177.234",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 01 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "103.18.47.79",
-      "server_port": 4145,
-      "version": "4",
-      "tag": "🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "124.41.228.156",
+      "server": "43.129.191.86",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe"
+      "version": "5",
+      "tag": "🇮🇳 印度 (India) 03 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "183.88.240.139",
-      "server_port": 4153,
-      "version": "4",
-      "tag": "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe"
+      "server": "129.222.104.28",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇳🇪 NE 04 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
@@ -46,37 +46,28 @@
       "tag": "🇵🇱 波兰 (Poland) 06 ★★★★☆ 家宽 - xiaohe"
     },
     {
-      "type": "socks",
-      "server": "201.184.186.226",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 07 ★★★☆☆ 家宽 - xiaohe"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇳🇪 NE 04 ★★★★☆ 家宽 - xiaohe",
         "🇷🇸 塞尔维亚 (Serbia) 05 ★★★★☆ 家宽 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 07 ★★★☆☆ 家宽 - xiaohe"
+        "🇵🇱 波兰 (Poland) 06 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe",
-        "🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇳🇪 NE 04 ★★★★☆ 家宽 - xiaohe",
         "🇷🇸 塞尔维亚 (Serbia) 05 ★★★★☆ 家宽 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 07 ★★★☆☆ 家宽 - xiaohe"
+        "🇵🇱 波兰 (Poland) 06 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

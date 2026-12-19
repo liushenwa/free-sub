@@ -10,15 +10,15 @@ proxies:
   udp: true
   type: socks4
 - name: 🇵🇱 波兰 (Poland) 02 - xiaohe
+  server: 95.215.234.228
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
   server: 31.42.2.113
   port: 5678
   udp: true
   type: socks4
-- name: 🇵🇱 波兰 (Poland) 03 - xiaohe
-  server: 185.149.202.97
-  port: 1080
-  udp: true
-  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

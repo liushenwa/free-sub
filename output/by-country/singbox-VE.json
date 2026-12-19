@@ -11,18 +11,27 @@
       "tag": "🇻🇪 VE 01 - xiaohe"
     },
     {
+      "type": "socks",
+      "server": "190.97.250.118",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇻🇪 VE 02 - xiaohe"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇪 VE 01 - xiaohe"
+        "🇻🇪 VE 01 - xiaohe",
+        "🇻🇪 VE 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇪 VE 01 - xiaohe"
+        "🇻🇪 VE 01 - xiaohe",
+        "🇻🇪 VE 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

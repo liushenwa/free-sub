@@ -4,43 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
-  server: 201.184.186.226
+- name: 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
+  server: 200.114.67.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
-  server: 62.80.177.234
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 148.230.168.184
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  server: 187.251.225.75
+- name: 🇷🇸 塞尔维亚 (Serbia) 02 ★★★★☆ 家宽 - xiaohe
+  server: 109.245.67.55
   port: 1080
   udp: true
   type: socks4
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaohe
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaohe
   server: 31.14.207.2
   port: 1080
   udp: true
   type: socks4
-- name: 🇽🇰 XK 06 - xiaohe
-  server: 82.114.68.218
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  server: 194.44.89.11
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇵🇱 波兰 (Poland) 08 - xiaohe
-  server: 82.160.138.58
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 46.39.252.44
   port: 1080
   udp: true
   type: socks4
@@ -49,26 +29,18 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
-  - 🇽🇰 XK 06 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
-  - 🇪🇸 西班牙 (Spain) 05 - xiaohe
-  - 🇽🇰 XK 06 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  - 🇵🇱 波兰 (Poland) 08 - xiaohe
+  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
+  - 🇷🇸 塞尔维亚 (Serbia) 02 ★★★★☆ 家宽 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 03 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
 rules:
 - MATCH,PROXIES

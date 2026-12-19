@@ -5,24 +5,17 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "202.40.179.18",
+      "server": "103.140.83.101",
       "server_port": 4145,
       "version": "4",
       "tag": "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "202.5.58.74",
+      "server": "103.136.0.76",
       "server_port": 1080,
       "version": "4",
       "tag": "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "163.47.145.59",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
     },
     {
       "type": "selector",
@@ -30,8 +23,7 @@
       "outbounds": [
         "auto",
         "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
       ]
     },
     {
@@ -39,8 +31,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe"
+        "🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

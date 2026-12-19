@@ -9,24 +9,24 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
-  server: 62.80.177.234
+- name: 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
+  server: 124.41.228.156
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

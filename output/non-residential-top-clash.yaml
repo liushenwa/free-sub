@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇦🇱 AL 01 - xiaohe
-  server: 46.252.38.247
+- name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  server: 187.251.225.75
   port: 1080
   udp: true
   type: socks4
-- name: 🇱🇾 LY 02 - xiaohe
-  server: 102.38.6.151
+- name: 🇩🇪 德国 (Germany) 02 - xiaohe
+  server: 185.110.124.123
   port: 1080
   udp: true
   type: socks4
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 82.144.219.59
+  server: 193.110.78.15
+  port: 5678
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  server: 170.80.32.223
   port: 1080
   udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 176.36.238.210
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
-  server: 77.89.198.166
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 37.46.230.55
   port: 1080
   udp: true
   type: socks5
@@ -34,20 +34,20 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇱 AL 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇩🇪 德国 (Germany) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇱 AL 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇩🇪 德国 (Germany) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
 rules:
 - MATCH,PROXIES

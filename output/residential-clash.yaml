@@ -4,19 +4,39 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  server: 97.68.153.2
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  server: 70.116.217.242
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
   server: 175.100.101.110
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  server: 118.71.88.86
+- name: 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
+  server: 200.114.67.27
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
+  server: 1.1.176.212
   port: 1080
   udp: true
   type: socks5
-- name: 🇫🇷 法国 (France) 03 ★★★★☆ 家宽 - xiaohe
-  server: 45.150.33.190
-  port: 11143
+- name: 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
+  server: 129.222.104.48
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇳🇪 NE 07 ★★★★☆ 家宽 - xiaohe
+  server: 129.222.104.24
+  port: 1080
   udp: true
   type: socks5
 proxy-groups:
@@ -24,16 +44,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  - 🇫🇷 法国 (France) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇪 NE 07 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 02 ★★★★★ 家宽 - xiaohe
-  - 🇫🇷 法国 (France) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇪 NE 07 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

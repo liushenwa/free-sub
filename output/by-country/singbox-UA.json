@@ -5,31 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "5.58.43.180",
+      "server": "46.160.89.114",
       "server_port": 1080,
-      "version": "5",
+      "version": "4",
       "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "185.218.203.69",
+      "server": "185.199.97.65",
       "server_port": 1080,
       "version": "5",
       "tag": "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "176.36.238.210",
+      "server": "37.46.230.55",
       "server_port": 1080,
       "version": "5",
       "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "46.160.89.114",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
     },
     {
       "type": "selector",
@@ -38,8 +31,7 @@
         "auto",
         "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
       ]
     },
     {
@@ -48,8 +40,7 @@
       "outbounds": [
         "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

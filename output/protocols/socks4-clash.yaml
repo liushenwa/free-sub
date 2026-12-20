@@ -4,33 +4,33 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  server: 183.88.240.139
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe
   server: 201.184.186.226
   port: 1080
   udp: true
   type: socks4
-- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+- name: 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
   server: 200.114.67.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
-  server: 171.226.94.129
-  port: 25482
-  udp: true
-  type: socks4
-- name: 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
-  server: 49.145.55.150
+- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  server: 118.71.187.82
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  server: 177.92.78.138
+- name: 🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe
+  server: 102.0.44.130
   port: 1080
   udp: true
   type: socks4
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
-  server: 188.132.150.253
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  server: 46.160.89.114
   port: 1080
   udp: true
   type: socks4
@@ -40,7 +40,7 @@ proxies:
   udp: true
   type: socks4
 - name: 🇻🇳 越南 (Vietnam) 08 - xiaohe
-  server: 118.69.176.235
+  server: 14.0.20.102
   port: 1080
   udp: true
   type: socks4
@@ -59,63 +59,103 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
-  server: 41.139.159.185
+- name: 🇮🇷 IR 12 - xiaohe
+  server: 93.118.148.135
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
-  server: 102.0.21.158
+- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  server: 46.39.252.44
   port: 1080
   udp: true
   type: socks4
-- name: 🇵🇸 PS 14 - xiaohe
-  server: 213.6.253.113
+- name: 🇹🇿 TZ 14 - xiaohe
+  server: 165.16.192.6
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇳 印度 (India) 15 - xiaohe
-  server: 103.164.18.61
+- name: 🇻🇳 越南 (Vietnam) 15 - xiaohe
+  server: 103.82.23.118
+  port: 6210
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 16 - xiaohe
+  server: 103.169.38.241
+  port: 8080
+  udp: true
+  type: socks4
+- name: 🇳🇵 尼泊尔 (Nepal) 17 - xiaohe
+  server: 124.41.215.221
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇬 KG 16 - xiaohe
-  server: 212.112.106.210
-  port: 1080
+- name: 🇧🇩 孟加拉 (Bangladesh) 18 - xiaohe
+  server: 203.190.8.59
+  port: 1088
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
+- name: 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
   server: 202.5.38.121
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇪 VE 18 - xiaohe
-  server: 190.97.250.118
+- name: 🇻🇳 越南 (Vietnam) 20 - xiaohe
+  server: 222.252.49.24
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
-  server: 202.5.39.45
+- name: 🇻🇳 越南 (Vietnam) 21 - xiaohe
+  server: 118.69.176.235
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
+- name: 🇰🇪 肯尼亚 (Kenya) 22 - xiaohe
+  server: 41.139.159.185
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 23 - xiaohe
+  server: 103.159.224.90
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇳 印度 (India) 24 - xiaohe
+  server: 103.131.60.183
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇲🇽 墨西哥 (Mexico) 25 - xiaohe
+  server: 148.230.247.181
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 26 - xiaohe
+  server: 202.5.39.76
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇲🇽 墨西哥 (Mexico) 27 - xiaohe
+  server: 189.201.187.3
+  port: 4145
+  udp: true
+  type: socks4
+- name: 🇮🇳 印度 (India) 28 - xiaohe
+  server: 103.174.159.177
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 29 - xiaohe
+  server: 1.52.252.83
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 30 - xiaohe
+  server: 180.211.93.111
+  port: 3108
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
   server: 103.181.122.17
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
-  server: 187.251.225.75
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇹🇿 TZ 22 - xiaohe
-  server: 165.16.192.85
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
-  server: 46.160.89.114
   port: 1080
   udp: true
   type: socks4
@@ -124,56 +164,72 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇻🇳 越南 (Vietnam) 08 - xiaohe
   - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 10 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 11 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
-  - 🇵🇸 PS 14 - xiaohe
-  - 🇮🇳 印度 (India) 15 - xiaohe
-  - 🇰🇬 KG 16 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
-  - 🇻🇪 VE 18 - xiaohe
+  - 🇮🇷 IR 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇹🇿 TZ 14 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 15 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 16 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 17 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 18 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
-  - 🇹🇿 TZ 22 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 20 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 21 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 22 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 23 - xiaohe
+  - 🇮🇳 印度 (India) 24 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 25 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 26 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 27 - xiaohe
+  - 🇮🇳 印度 (India) 28 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 29 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 30 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇻🇳 越南 (Vietnam) 08 - xiaohe
   - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 10 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 11 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
-  - 🇵🇸 PS 14 - xiaohe
-  - 🇮🇳 印度 (India) 15 - xiaohe
-  - 🇰🇬 KG 16 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
-  - 🇻🇪 VE 18 - xiaohe
+  - 🇮🇷 IR 12 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 13 - xiaohe
+  - 🇹🇿 TZ 14 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 15 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 16 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 17 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 18 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
-  - 🇹🇿 TZ 22 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 20 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 21 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 22 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 23 - xiaohe
+  - 🇮🇳 印度 (India) 24 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 25 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 26 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 27 - xiaohe
+  - 🇮🇳 印度 (India) 28 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 29 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 30 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
 rules:
 - MATCH,PROXIES

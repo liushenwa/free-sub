@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  server: 148.230.167.203
+  server: 148.230.247.181
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 - name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  server: 187.251.225.75
-  port: 1080
+  server: 189.201.187.3
+  port: 4145
   udp: true
   type: socks4
 proxy-groups:

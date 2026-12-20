@@ -5,51 +5,33 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "187.251.225.75",
+      "server": "201.184.186.226",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "185.110.124.123",
+      "server": "200.114.67.27",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇩🇪 德国 (Germany) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "193.110.78.15",
-      "server_port": 5678,
-      "version": "4",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "170.80.32.223",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe"
+      "tag": "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇩🇪 德国 (Germany) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 04 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇩🇪 德国 (Germany) 02 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 04 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

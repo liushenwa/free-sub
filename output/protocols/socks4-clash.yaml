@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
-  server: 175.100.101.110
+- name: 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
+  server: 201.184.186.226
   port: 1080
   udp: true
   type: socks4
@@ -14,44 +14,44 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 187.251.225.75
+- name: 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
+  server: 171.226.94.129
+  port: 25482
+  udp: true
+  type: socks4
+- name: 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
+  server: 49.145.55.150
   port: 1080
   udp: true
   type: socks4
-- name: 🇩🇪 德国 (Germany) 04 - xiaohe
-  server: 185.110.124.123
+- name: 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  server: 177.92.78.138
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  server: 193.110.78.15
-  port: 5678
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 06 - xiaohe
-  server: 170.80.32.223
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇹🇷 土耳其 (Turkey) 07 - xiaohe
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
   server: 188.132.150.253
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇬 KG 08 - xiaohe
-  server: 92.62.74.75
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  server: 77.232.163.139
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 09 - xiaohe
-  server: 103.140.83.101
-  port: 4145
+- name: 🇻🇳 越南 (Vietnam) 08 - xiaohe
+  server: 118.69.176.235
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇳 印度 (India) 09 - xiaohe
+  server: 103.140.19.218
+  port: 1080
   udp: true
   type: socks4
 - name: 🇧🇩 孟加拉 (Bangladesh) 10 - xiaohe
-  server: 165.99.90.3
-  port: 1080
+  server: 103.140.83.101
+  port: 4145
   udp: true
   type: socks4
 - name: 🇧🇩 孟加拉 (Bangladesh) 11 - xiaohe
@@ -59,43 +59,63 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇲🇬 MG 12 - xiaohe
-  server: 102.18.12.102
+- name: 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
+  server: 41.139.159.185
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇷 IR 13 - xiaohe
-  server: 93.118.148.135
+- name: 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
+  server: 102.0.21.158
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
-  server: 194.44.89.11
+- name: 🇵🇸 PS 14 - xiaohe
+  server: 213.6.253.113
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 15 - xiaohe
+- name: 🇮🇳 印度 (India) 15 - xiaohe
+  server: 103.164.18.61
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇰🇬 KG 16 - xiaohe
+  server: 212.112.106.210
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
   server: 202.5.38.121
   port: 1080
   udp: true
   type: socks4
-- name: 🇦🇱 AL 16 - xiaohe
-  server: 46.252.38.247
+- name: 🇻🇪 VE 18 - xiaohe
+  server: 190.97.250.118
   port: 1080
   udp: true
   type: socks4
-- name: 🇿🇦 南非 (South Africa) 17 - xiaohe
-  server: 160.226.159.74
+- name: 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
+  server: 202.5.39.45
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 18 - xiaohe
-  server: 45.198.8.98
+- name: 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
+  server: 103.181.122.17
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 19 - xiaohe
-  server: 186.233.1.27
+- name: 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
+  server: 187.251.225.75
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇹🇿 TZ 22 - xiaohe
+  server: 165.16.192.85
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
+  server: 46.160.89.114
   port: 1080
   udp: true
   type: socks4
@@ -104,48 +124,56 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
   - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇩🇪 德国 (Germany) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
-  - 🇰🇬 KG 08 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 09 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 - xiaohe
+  - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 10 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 11 - xiaohe
-  - 🇲🇬 MG 12 - xiaohe
-  - 🇮🇷 IR 13 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 15 - xiaohe
-  - 🇦🇱 AL 16 - xiaohe
-  - 🇿🇦 南非 (South Africa) 17 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 18 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 19 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
+  - 🇵🇸 PS 14 - xiaohe
+  - 🇮🇳 印度 (India) 15 - xiaohe
+  - 🇰🇬 KG 16 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
+  - 🇻🇪 VE 18 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
+  - 🇹🇿 TZ 22 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe
   - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  - 🇩🇪 德国 (Germany) 04 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 06 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 07 - xiaohe
-  - 🇰🇬 KG 08 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 09 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 04 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 05 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 - xiaohe
+  - 🇮🇳 印度 (India) 09 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 10 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 11 - xiaohe
-  - 🇲🇬 MG 12 - xiaohe
-  - 🇮🇷 IR 13 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 15 - xiaohe
-  - 🇦🇱 AL 16 - xiaohe
-  - 🇿🇦 南非 (South Africa) 17 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 18 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 19 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 12 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 13 - xiaohe
+  - 🇵🇸 PS 14 - xiaohe
+  - 🇮🇳 印度 (India) 15 - xiaohe
+  - 🇰🇬 KG 16 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 17 - xiaohe
+  - 🇻🇪 VE 18 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 19 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 20 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 21 - xiaohe
+  - 🇹🇿 TZ 22 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 23 - xiaohe
 rules:
 - MATCH,PROXIES

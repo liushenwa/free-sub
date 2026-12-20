@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "148.230.167.203",
+      "server": "82.160.138.58",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
+      "version": "4",
+      "tag": "🇵🇱 波兰 (Poland) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
+        "🇵🇱 波兰 (Poland) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

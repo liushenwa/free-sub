@@ -6,369 +6,254 @@ log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
   server: 172.245.21.34
-  port: 46165
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 38943
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
   port: 34159
   udp: true
   type: socks5
-- name: 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
-  server: 45.150.33.190
-  port: 11143
+- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 42483
   udp: true
   type: socks5
-- name: 🇵🇱 波兰 (Poland) 05 ★★★★☆ 家宽 - xiaohe
-  server: 89.230.243.11
+- name: 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  server: 49.0.80.24
   port: 1080
   udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 06 ★★★★★ 家宽 - xiaohe
-  server: 62.80.177.234
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe
+  type: socks4
+- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
   server: 118.71.187.82
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 08 ★★★★★ 家宽 - xiaohe
-  server: 118.71.94.117
+- name: 🇰🇭 柬埔寨 (Cambodia) 05 ★★★★★ 家宽 - xiaohe
+  server: 175.100.101.110
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇨🇴 哥伦比亚 (Colombia) 06 ★★★☆☆ 家宽 - xiaohe
+  server: 201.184.186.226
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇦 PA 07 ★★★★★ 家宽 - xiaohe
+  server: 190.218.74.74
   port: 1080
   udp: true
   type: socks5
-- name: 🇳🇵 尼泊尔 (Nepal) 09 ★★★★★ 家宽 - xiaohe
-  server: 124.41.252.82
+- name: 🇹🇭 泰国 (Thailand) 08 ★★★★☆ 家宽 - xiaohe
+  server: 1.1.176.212
   port: 1080
   udp: true
   type: socks5
-- name: 🇲🇹 马耳他 (Malta) 10 ★★★★☆ 家宽 - xiaohe
-  server: 213.165.184.135
+- name: 🇨🇱 智利 (Chile) 09 ★★★★★ 家宽 - xiaohe
+  server: 200.114.67.27
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
+  server: 70.116.217.242
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 11 ★★★★★ 家宽 - xiaohe
-  server: 62.80.168.19
+- name: 🇨🇾 塞浦路斯 (Cyprus) 11 ★★★★★ 家宽 - xiaohe
+  server: 87.228.195.70
   port: 1080
   udp: true
   type: socks5
-- name: 🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe
-  server: 183.88.240.139
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 13 ★★★★★ 家宽 - xiaohe
-  server: 118.71.50.229
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇹🇭 泰国 (Thailand) 14 ★★★★☆ 家宽 - xiaohe
-  server: 1.1.180.176
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe
-  server: 5.172.72.52
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇵🇱 波兰 (Poland) 16 ★★★★★ 移动家宽 - xiaohe
-  server: 31.179.154.43
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
-  server: 46.39.252.44
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇨🇿 捷克 (Czech) 18 - xiaohe
-  server: 46.167.231.64
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 19 - xiaohe
-  server: 170.80.221.192
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇲🇾 马来西亚 (Malaysia) 20 - xiaohe
-  server: 103.1.105.10
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇹🇷 土耳其 (Turkey) 21 - xiaohe
-  server: 188.132.150.253
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 22 - xiaohe
-  server: 103.102.13.107
-  port: 8080
-  udp: true
-  type: socks4
-- name: 🇭🇺 匈牙利 (Hungary) 23 - xiaohe
-  server: 89.134.180.28
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇰 MK 24 - xiaohe
-  server: 62.162.197.140
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇩 印尼 (Indonesia) 25 - xiaohe
-  server: 103.136.244.65
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 26 - xiaohe
-  server: 103.169.186.151
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇭🇷 克罗地亚 (Croatia) 27 - xiaohe
-  server: 161.53.92.253
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇵🇭 菲律宾 (Philippines) 28 - xiaohe
-  server: 27.110.168.74
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 29 - xiaohe
-  server: 14.0.20.102
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇹🇷 土耳其 (Turkey) 30 - xiaohe
-  server: 87.76.138.49
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
-  server: 103.140.83.101
+- name: 🇮🇩 印尼 (Indonesia) 12 ★★★★★ 家宽 - xiaohe
+  server: 103.18.47.79
   port: 4145
   udp: true
   type: socks4
-- name: 🇲🇳 MN 32 - xiaohe
-  server: 43.231.114.52
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇳 印度 (India) 33 - xiaohe
-  server: 103.140.19.218
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 34 - xiaohe
-  server: 102.0.21.158
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 35 - xiaohe
-  server: 202.5.50.214
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 36 - xiaohe
-  server: 202.5.39.12
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 37 - xiaohe
-  server: 41.139.159.185
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇳 印度 (India) 38 - xiaohe
-  server: 103.101.233.73
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 39 - xiaohe
-  server: 130.94.5.153
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 40 - xiaohe
-  server: 5.58.253.49
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 41 - xiaohe
-  server: 203.190.8.59
-  port: 1088
-  udp: true
-  type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 42 - xiaohe
-  server: 185.218.203.69
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇲🇩 摩尔多瓦 (Moldova) 43 - xiaohe
-  server: 77.89.198.166
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 44 - xiaohe
-  server: 194.44.130.218
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 45 - xiaohe
-  server: 37.46.230.55
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇩 孟加拉 (Bangladesh) 46 - xiaohe
-  server: 202.40.179.18
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 47 - xiaohe
+- name: 🇲🇽 墨西哥 (Mexico) 13 - xiaohe
   server: 187.251.224.85
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 48 - xiaohe
-  server: 41.72.199.210
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇸🇪 瑞典 (Sweden) 49 - xiaohe
-  server: 79.136.112.244
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇬 KG 50 - xiaohe
-  server: 212.112.98.72
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 51 - xiaohe
-  server: 78.26.220.137
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇳 印度 (India) 52 - xiaohe
-  server: 103.79.165.217
+- name: 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
+  server: 194.44.211.141
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇳 印度 (India) 53 - xiaohe
+- name: 🇱🇾 LY 15 - xiaohe
+  server: 102.38.6.153
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 16 - xiaohe
+  server: 5.58.253.49
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇲🇽 墨西哥 (Mexico) 17 - xiaohe
+  server: 148.230.146.98
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇭🇺 匈牙利 (Hungary) 18 - xiaohe
+  server: 86.101.58.81
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇬 保加利亚 (Bulgaria) 19 - xiaohe
+  server: 217.145.94.124
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 20 - xiaohe
+  server: 178.210.131.168
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇦🇷 阿根廷 (Argentina) 21 - xiaohe
+  server: 45.172.177.1
+  port: 59341
+  udp: true
+  type: socks4
+- name: 🇲🇾 马来西亚 (Malaysia) 22 - xiaohe
+  server: 103.1.105.10
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇵🇭 菲律宾 (Philippines) 23 - xiaohe
+  server: 27.110.168.74
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇷🇺 俄罗斯 (Russia) 24 - xiaohe
+  server: 80.72.21.44
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇮🇳 印度 (India) 25 - xiaohe
   server: 103.131.60.183
   port: 1080
   udp: true
   type: socks4
-- name: 🇸🇾 SY 54 - xiaohe
-  server: 178.253.99.32
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇹🇭 泰国 (Thailand) 55 - xiaohe
-  server: 61.91.180.10
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇻🇳 越南 (Vietnam) 56 - xiaohe
-  server: 42.118.147.247
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇷🇺 俄罗斯 (Russia) 57 - xiaohe
-  server: 77.232.163.139
+- name: 🇹🇷 土耳其 (Turkey) 26 - xiaohe
+  server: 188.132.150.253
   port: 1080
   udp: true
   type: socks4
-- name: 🇷🇴 罗马尼亚 (Romania) 58 - xiaohe
-  server: 81.196.198.208
-  port: 1080
+- name: 🇧🇩 孟加拉 (Bangladesh) 27 - xiaohe
+  server: 103.140.83.101
+  port: 4145
   udp: true
-  type: socks5
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 59 - xiaohe
-  server: 109.248.131.121
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 28 - xiaohe
+  server: 202.5.38.121
   port: 1080
   udp: true
   type: socks4
-- name: 🇸🇦 沙特 (Saudi Arabia) 60 - xiaohe
-  server: 45.150.33.190
-  port: 11192
-  udp: true
-  type: socks5
-- name: 🇵🇸 PS 61 - xiaohe
-  server: 213.6.193.82
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇮🇩 印尼 (Indonesia) 62 - xiaohe
-  server: 36.91.5.58
+- name: 🇦🇷 阿根廷 (Argentina) 29 - xiaohe
+  server: 198.12.33.248
   port: 1080
   udp: true
   type: socks4
-- name: 🇲🇰 MK 63 - xiaohe
-  server: 62.162.199.120
+- name: 🇺🇦 乌克兰 (Ukraine) 30 - xiaohe
+  server: 176.36.238.210
   port: 1080
   udp: true
   type: socks5
-- name: 🇿🇦 南非 (South Africa) 64 - xiaohe
-  server: 160.226.159.74
+- name: 🇰🇬 KG 31 - xiaohe
+  server: 212.112.106.210
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 65 - xiaohe
-  server: 46.160.89.114
+- name: 🇸🇾 SY 32 - xiaohe
+  server: 178.253.99.68
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇵🇱 波兰 (Poland) 33 - xiaohe
+  server: 185.149.202.10
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 66 - xiaohe
-  server: 202.5.39.14
-  port: 1080
+- name: 🇻🇳 越南 (Vietnam) 34 - xiaohe
+  server: 14.251.2.3
+  port: 4153
   udp: true
-  type: socks5
-- name: 🇳🇵 尼泊尔 (Nepal) 67 - xiaohe
-  server: 124.41.215.221
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 35 - xiaohe
+  server: 103.181.122.17
   port: 1080
   udp: true
   type: socks4
-- name: 🇰🇭 柬埔寨 (Cambodia) 68 - xiaohe
-  server: 202.178.116.246
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇪 肯尼亚 (Kenya) 69 - xiaohe
-  server: 102.0.41.192
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇭🇰 中国香港 (Hong Kong) 70 - xiaohe
+- name: 🇭🇰 中国香港 (Hong Kong) 36 - xiaohe
   server: 113.255.106.159
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 71 - xiaohe
-  server: 163.47.145.59
+- name: 🇳🇵 尼泊尔 (Nepal) 37 - xiaohe
+  server: 124.41.203.53
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇳 印度 (India) 72 - xiaohe
-  server: 103.164.18.61
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇳 印度 (India) 73 - xiaohe
-  server: 123.136.128.178
+- name: 🇮🇩 印尼 (Indonesia) 38 - xiaohe
+  server: 103.18.78.156
   port: 1080
   udp: true
   type: socks5
+- name: 🇮🇳 印度 (India) 39 - xiaohe
+  server: 103.140.19.218
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 40 - xiaohe
+  server: 176.102.192.211
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇻🇪 VE 41 - xiaohe
+  server: 190.97.250.118
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 42 - xiaohe
+  server: 170.80.221.192
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇧🇼 BW 43 - xiaohe
+  server: 129.205.202.30
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 44 - xiaohe
+  server: 185.218.203.69
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇭🇳 HN 45 - xiaohe
+  server: 45.190.13.12
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇲🇽 墨西哥 (Mexico) 46 - xiaohe
+  server: 187.251.225.75
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 47 - xiaohe
+  server: 172.80.117.43
+  port: 20038
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 48 - xiaohe
+  server: 203.190.8.59
+  port: 1088
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 49 - xiaohe
+  server: 202.40.179.18
+  port: 4145
+  udp: true
+  type: socks4
+- name: 🇮🇩 印尼 (Indonesia) 50 - xiaohe
+  server: 36.91.5.58
+  port: 1080
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -376,77 +261,54 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
   - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 06 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 09 ★★★★★ 家宽 - xiaohe
-  - 🇲🇹 马耳他 (Malta) 10 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 11 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 13 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 14 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 16 ★★★★★ 移动家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
-  - 🇨🇿 捷克 (Czech) 18 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 19 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 20 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 21 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 22 - xiaohe
-  - 🇭🇺 匈牙利 (Hungary) 23 - xiaohe
-  - 🇲🇰 MK 24 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 25 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 26 - xiaohe
-  - 🇭🇷 克罗地亚 (Croatia) 27 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 28 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 29 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 30 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
-  - 🇲🇳 MN 32 - xiaohe
-  - 🇮🇳 印度 (India) 33 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 34 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 05 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 06 ★★★☆☆ 家宽 - xiaohe
+  - 🇵🇦 PA 07 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 09 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 11 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 12 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 13 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
+  - 🇱🇾 LY 15 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 16 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 17 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 18 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 19 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 20 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 21 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 22 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 23 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 24 - xiaohe
+  - 🇮🇳 印度 (India) 25 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 26 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 27 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 28 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 29 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 30 - xiaohe
+  - 🇰🇬 KG 31 - xiaohe
+  - 🇸🇾 SY 32 - xiaohe
+  - 🇵🇱 波兰 (Poland) 33 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 34 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 35 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 36 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 37 - xiaohe
-  - 🇮🇳 印度 (India) 38 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 39 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 36 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 37 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 38 - xiaohe
+  - 🇮🇳 印度 (India) 39 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 40 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 41 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 42 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 43 - xiaohe
+  - 🇻🇪 VE 41 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 42 - xiaohe
+  - 🇧🇼 BW 43 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 44 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 45 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 46 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 47 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 48 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 49 - xiaohe
-  - 🇰🇬 KG 50 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 51 - xiaohe
-  - 🇮🇳 印度 (India) 52 - xiaohe
-  - 🇮🇳 印度 (India) 53 - xiaohe
-  - 🇸🇾 SY 54 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 55 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 56 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 57 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 58 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 59 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 60 - xiaohe
-  - 🇵🇸 PS 61 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 62 - xiaohe
-  - 🇲🇰 MK 63 - xiaohe
-  - 🇿🇦 南非 (South Africa) 64 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 65 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 66 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 67 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 68 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 69 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 70 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 71 - xiaohe
-  - 🇮🇳 印度 (India) 72 - xiaohe
-  - 🇮🇳 印度 (India) 73 - xiaohe
+  - 🇭🇳 HN 45 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 46 - xiaohe
+  - 🇺🇸 美国 (United States) 47 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 48 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 49 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 50 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -454,76 +316,53 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
   - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 06 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 08 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 09 ★★★★★ 家宽 - xiaohe
-  - 🇲🇹 马耳他 (Malta) 10 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 11 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 13 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 14 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 16 ★★★★★ 移动家宽 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaohe
-  - 🇨🇿 捷克 (Czech) 18 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 19 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 20 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 21 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 22 - xiaohe
-  - 🇭🇺 匈牙利 (Hungary) 23 - xiaohe
-  - 🇲🇰 MK 24 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 25 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 26 - xiaohe
-  - 🇭🇷 克罗地亚 (Croatia) 27 - xiaohe
-  - 🇵🇭 菲律宾 (Philippines) 28 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 29 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 30 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 31 - xiaohe
-  - 🇲🇳 MN 32 - xiaohe
-  - 🇮🇳 印度 (India) 33 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 34 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 05 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 06 ★★★☆☆ 家宽 - xiaohe
+  - 🇵🇦 PA 07 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 09 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 11 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 12 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 13 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 14 - xiaohe
+  - 🇱🇾 LY 15 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 16 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 17 - xiaohe
+  - 🇭🇺 匈牙利 (Hungary) 18 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 19 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 20 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 21 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 22 - xiaohe
+  - 🇵🇭 菲律宾 (Philippines) 23 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 24 - xiaohe
+  - 🇮🇳 印度 (India) 25 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 26 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 27 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 28 - xiaohe
+  - 🇦🇷 阿根廷 (Argentina) 29 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 30 - xiaohe
+  - 🇰🇬 KG 31 - xiaohe
+  - 🇸🇾 SY 32 - xiaohe
+  - 🇵🇱 波兰 (Poland) 33 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 34 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 35 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 36 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 37 - xiaohe
-  - 🇮🇳 印度 (India) 38 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 39 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 36 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 37 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 38 - xiaohe
+  - 🇮🇳 印度 (India) 39 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 40 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 41 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 42 - xiaohe
-  - 🇲🇩 摩尔多瓦 (Moldova) 43 - xiaohe
+  - 🇻🇪 VE 41 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 42 - xiaohe
+  - 🇧🇼 BW 43 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 44 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 45 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 46 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 47 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 48 - xiaohe
-  - 🇸🇪 瑞典 (Sweden) 49 - xiaohe
-  - 🇰🇬 KG 50 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 51 - xiaohe
-  - 🇮🇳 印度 (India) 52 - xiaohe
-  - 🇮🇳 印度 (India) 53 - xiaohe
-  - 🇸🇾 SY 54 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 55 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 56 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 57 - xiaohe
-  - 🇷🇴 罗马尼亚 (Romania) 58 - xiaohe
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 59 - xiaohe
-  - 🇸🇦 沙特 (Saudi Arabia) 60 - xiaohe
-  - 🇵🇸 PS 61 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 62 - xiaohe
-  - 🇲🇰 MK 63 - xiaohe
-  - 🇿🇦 南非 (South Africa) 64 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 65 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 66 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 67 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 68 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 69 - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 70 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 71 - xiaohe
-  - 🇮🇳 印度 (India) 72 - xiaohe
-  - 🇮🇳 印度 (India) 73 - xiaohe
+  - 🇭🇳 HN 45 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 46 - xiaohe
+  - 🇺🇸 美国 (United States) 47 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 48 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 49 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 50 - xiaohe
 rules:
 - MATCH,PROXIES

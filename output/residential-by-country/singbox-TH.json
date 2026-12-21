@@ -5,14 +5,14 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "183.88.240.139",
-      "server_port": 4153,
+      "server": "49.0.80.24",
+      "server_port": 1080,
       "version": "4",
-      "tag": "🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "1.1.180.176",
+      "server": "1.1.176.212",
       "server_port": 1080,
       "version": "5",
       "tag": "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
@@ -22,7 +22,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
         "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
       ]
     },
@@ -30,7 +30,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
         "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"

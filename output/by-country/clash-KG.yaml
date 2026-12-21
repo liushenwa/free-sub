@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇬 KG 01 - xiaohe
-  server: 212.112.98.72
+  server: 212.112.106.210
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

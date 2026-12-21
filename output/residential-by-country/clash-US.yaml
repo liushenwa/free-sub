@@ -5,20 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 34159
+  server: 70.116.217.242
+  port: 1080
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
   server: 172.245.21.34
-  port: 38943
+  port: 34159
   udp: true
   type: socks5
 - name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
   server: 172.245.21.34
-  port: 46165
+  port: 42483
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

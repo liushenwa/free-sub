@@ -5,45 +5,17 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "103.140.19.218",
+      "server": "103.131.60.183",
       "server_port": 1080,
       "version": "4",
       "tag": "🇮🇳 印度 (India) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "103.101.233.73",
+      "server": "103.140.19.218",
       "server_port": 1080,
-      "version": "5",
+      "version": "4",
       "tag": "🇮🇳 印度 (India) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.79.165.217",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇮🇳 印度 (India) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.131.60.183",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇮🇳 印度 (India) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "103.164.18.61",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇮🇳 印度 (India) 05 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "123.136.128.178",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇮🇳 印度 (India) 06 - xiaohe"
     },
     {
       "type": "selector",
@@ -51,11 +23,7 @@
       "outbounds": [
         "auto",
         "🇮🇳 印度 (India) 01 - xiaohe",
-        "🇮🇳 印度 (India) 02 - xiaohe",
-        "🇮🇳 印度 (India) 03 - xiaohe",
-        "🇮🇳 印度 (India) 04 - xiaohe",
-        "🇮🇳 印度 (India) 05 - xiaohe",
-        "🇮🇳 印度 (India) 06 - xiaohe"
+        "🇮🇳 印度 (India) 02 - xiaohe"
       ]
     },
     {
@@ -63,11 +31,7 @@
       "tag": "auto",
       "outbounds": [
         "🇮🇳 印度 (India) 01 - xiaohe",
-        "🇮🇳 印度 (India) 02 - xiaohe",
-        "🇮🇳 印度 (India) 03 - xiaohe",
-        "🇮🇳 印度 (India) 04 - xiaohe",
-        "🇮🇳 印度 (India) 05 - xiaohe",
-        "🇮🇳 印度 (India) 06 - xiaohe"
+        "🇮🇳 印度 (India) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

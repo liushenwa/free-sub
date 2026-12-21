@@ -4,22 +4,64 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇹 意大利 (Italy) 01 ★★★★★ 家宽 - xiaohe
-  server: 5.172.72.52
-  port: 1080
+- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 46165
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 38943
   udp: true
   type: socks5
+- name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 34159
+  udp: true
+  type: socks5
+- name: 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
+  server: 45.150.33.190
+  port: 11143
+  udp: true
+  type: socks5
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  server: 46.39.252.44
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇨🇿 捷克 (Czech) 06 - xiaohe
+  server: 46.167.231.64
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 07 - xiaohe
+  server: 170.80.221.192
+  port: 4153
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇹 意大利 (Italy) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  - 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇨🇿 捷克 (Czech) 06 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇹 意大利 (Italy) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  - 🇫🇷 法国 (France) 04 ★★★★☆ 家宽 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇨🇿 捷克 (Czech) 06 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 07 - xiaohe
 rules:
 - MATCH,PROXIES

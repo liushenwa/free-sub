@@ -5,87 +5,159 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "200.114.67.27",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
+      "server": "172.245.21.34",
+      "server_port": 34159,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "5.172.72.52",
+      "server": "172.245.21.34",
+      "server_port": 38943,
+      "version": "5",
+      "tag": "🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "172.245.21.34",
+      "server_port": 46165,
+      "version": "4",
+      "tag": "🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "62.80.177.234",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇮🇹 意大利 (Italy) 02 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 04 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "62.80.168.19",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 05 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
       "server": "118.71.187.82",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 06 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "130.94.43.234",
+      "server": "118.71.94.117",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "102.0.44.130",
+      "server": "124.41.252.82",
       "server_port": 1080,
+      "version": "5",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 08 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "118.71.50.229",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.179.154.43",
+      "server_port": 4153,
       "version": "4",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇵🇱 波兰 (Poland) 10 ★★★★★ 移动家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "45.150.33.190",
+      "server_port": 11143,
+      "version": "5",
+      "tag": "🇫🇷 法国 (France) 11 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
       "server": "183.88.240.139",
       "server_port": 4153,
       "version": "4",
-      "tag": "🇹🇭 泰国 (Thailand) 06 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "1.1.176.212",
+      "server": "1.1.180.176",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇹🇭 泰国 (Thailand) 13 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "201.184.186.226",
+      "server": "213.165.184.135",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 08 ★★★☆☆ 家宽 - xiaohe"
+      "version": "5",
+      "tag": "🇲🇹 马耳他 (Malta) 14 ★★★★☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "5.172.72.52",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "89.230.243.11",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇵🇱 波兰 (Poland) 16 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇹 意大利 (Italy) 02 ★★★★★ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 04 ★★★★★ 家宽 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 08 ★★★☆☆ 家宽 - xiaohe"
+        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 08 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 10 ★★★★★ 移动家宽 - xiaohe",
+        "🇫🇷 法国 (France) 11 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 13 ★★★★☆ 家宽 - xiaohe",
+        "🇲🇹 马耳他 (Malta) 14 ★★★★☆ 家宽 - xiaohe",
+        "🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 16 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇹 意大利 (Italy) 02 ★★★★★ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 03 ★★★★★ 家宽 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 04 ★★★★★ 家宽 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 05 ★★★★★ 移动家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 08 ★★★☆☆ 家宽 - xiaohe"
+        "🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe",
+        "🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 ★★★★★ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 06 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 07 ★★★★★ 家宽 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 08 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 10 ★★★★★ 移动家宽 - xiaohe",
+        "🇫🇷 法国 (France) 11 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 12 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 13 ★★★★☆ 家宽 - xiaohe",
+        "🇲🇹 马耳他 (Malta) 14 ★★★★☆ 家宽 - xiaohe",
+        "🇮🇹 意大利 (Italy) 15 ★★★★☆ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 16 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -15,22 +15,27 @@ proxies:
   udp: true
   type: socks4
 - name: 🇧🇩 孟加拉 (Bangladesh) 03 - xiaohe
+  server: 202.5.39.12
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
   server: 203.190.8.59
   port: 1088
   udp: true
   type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
-  server: 202.5.38.121
-  port: 1080
-  udp: true
-  type: socks4
 - name: 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
-  server: 202.5.39.76
-  port: 1080
+  server: 202.40.179.18
+  port: 4145
   udp: true
   type: socks4
 - name: 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
-  server: 103.181.122.17
+  server: 202.5.39.14
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
+  server: 163.47.145.59
   port: 1080
   udp: true
   type: socks4
@@ -45,6 +50,7 @@ proxy-groups:
   - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +62,6 @@ proxy-groups:
   - 🇧🇩 孟加拉 (Bangladesh) 04 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 05 - xiaohe
   - 🇧🇩 孟加拉 (Bangladesh) 06 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 07 - xiaohe
 rules:
 - MATCH,PROXIES

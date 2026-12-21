@@ -5,20 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 46.160.89.114
+  server: 5.58.253.49
   port: 1080
   udp: true
   type: socks4
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 185.199.97.65
+  server: 185.218.203.69
   port: 1080
   udp: true
   type: socks5
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  server: 194.44.130.218
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   server: 37.46.230.55
   port: 1080
   udp: true
   type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 78.26.220.137
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  server: 46.160.89.114
+  port: 1080
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
@@ -27,6 +42,9 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -35,5 +53,8 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
 rules:
 - MATCH,PROXIES

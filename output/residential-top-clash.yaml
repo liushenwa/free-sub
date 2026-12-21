@@ -4,99 +4,78 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  server: 70.116.217.242
+- name: 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  server: 110.34.3.158
   port: 1080
   udp: true
   type: socks5
-- name: 🇹🇭 泰国 (Thailand) 02 ★★★★★ 家宽 - xiaohe
-  server: 49.0.80.24
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  server: 175.100.101.110
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 34159
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 42483
-  udp: true
-  type: socks5
-- name: 🇨🇱 智利 (Chile) 06 ★★★★★ 家宽 - xiaohe
+- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
   server: 200.114.67.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 07 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇵🇦 PA 08 ★★★★★ 家宽 - xiaohe
-  server: 190.218.74.74
+- name: 🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe
+  server: 177.47.137.102
   port: 1080
   udp: true
   type: socks5
-- name: 🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe
-  server: 118.71.187.82
+- name: 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  server: 118.71.172.208
   port: 1080
   udp: true
-  type: socks4
-- name: 🇨🇾 塞浦路斯 (Cyprus) 10 ★★★★★ 家宽 - xiaohe
+  type: socks5
+- name: 🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe
   server: 87.228.195.70
   port: 1080
   udp: true
   type: socks5
-- name: 🇹🇭 泰国 (Thailand) 11 ★★★★☆ 家宽 - xiaohe
-  server: 1.1.176.212
+- name: 🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe
+  server: 31.179.154.43
+  port: 4153
+  udp: true
+  type: socks4
+- name: 🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe
+  server: 45.150.33.190
+  port: 11143
+  udp: true
+  type: socks5
+- name: 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
+  server: 171.253.93.203
   port: 1080
   udp: true
   type: socks5
-- name: 🇨🇴 哥伦比亚 (Colombia) 12 ★★★☆☆ 家宽 - xiaohe
-  server: 201.184.186.226
+- name: 🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe
+  server: 118.174.196.205
   port: 1080
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 06 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 07 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 08 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe
-  - 🇨🇾 塞浦路斯 (Cyprus) 10 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 11 ★★★★☆ 家宽 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 12 ★★★☆☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe
+  - 🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 06 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 07 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 08 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 09 ★★★★★ 家宽 - xiaohe
-  - 🇨🇾 塞浦路斯 (Cyprus) 10 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 11 ★★★★☆ 家宽 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 12 ★★★☆☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe
+  - 🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

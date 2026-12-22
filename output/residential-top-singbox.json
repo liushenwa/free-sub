@@ -5,96 +5,105 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "110.34.3.158",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "200.114.67.27",
+      "server": "49.0.80.24",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "177.47.137.102",
+      "server": "175.100.101.110",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe"
+      "version": "4",
+      "tag": "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "118.71.172.208",
+      "server": "190.218.74.74",
       "server_port": 1080,
       "version": "5",
+      "tag": "🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "118.71.187.82",
+      "server_port": 1080,
+      "version": "4",
       "tag": "🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "87.228.195.70",
+      "server": "124.41.252.82",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "31.179.154.43",
-      "server_port": 4153,
+      "server": "177.20.182.82",
+      "server_port": 1080,
       "version": "4",
-      "tag": "🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 06 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "125.26.21.160",
+      "server_port": 44336,
+      "version": "4",
+      "tag": "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
       "server": "45.150.33.190",
-      "server_port": 11143,
+      "server_port": 10001,
       "version": "5",
-      "tag": "🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "171.253.93.203",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe"
+      "server": "45.115.115.37",
+      "server_port": 9090,
+      "version": "4",
+      "tag": "🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "118.174.196.205",
+      "server": "201.184.186.226",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe"
+      "version": "4",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 10 ★★★☆☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
+        "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe",
         "🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe",
-        "🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe",
-        "🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 06 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 08 ★★★★☆ 家宽 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 10 ★★★☆☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 03 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
+        "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇦 PA 03 ★★★★★ 家宽 - xiaohe",
         "🇻🇳 越南 (Vietnam) 04 ★★★★★ 家宽 - xiaohe",
-        "🇨🇾 塞浦路斯 (Cyprus) 05 ★★★★★ 家宽 - xiaohe",
-        "🇵🇱 波兰 (Poland) 06 ★★★★★ 移动家宽 - xiaohe",
-        "🇫🇷 法国 (France) 07 ★★★★☆ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 08 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 09 ★★★★☆ 家宽 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 05 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 06 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 ★★★★☆ 家宽 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 08 ★★★★☆ 家宽 - xiaohe",
+        "🇧🇩 孟加拉 (Bangladesh) 09 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 10 ★★★☆☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

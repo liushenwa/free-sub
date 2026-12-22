@@ -5,45 +5,45 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 91.195.86.196
+  server: 213.231.6.18
   port: 1080
   udp: true
-  type: socks4
+  type: socks5
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 46.160.89.114
+  server: 194.44.139.142
   port: 1080
   udp: true
   type: socks4
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 78.26.220.137
+  server: 178.158.197.164
   port: 1080
   udp: true
   type: socks5
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  server: 46.160.89.114
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   server: 176.32.1.8
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
-  server: 193.110.78.15
-  port: 5678
-  udp: true
-  type: socks4
 - name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
-  server: 178.210.132.251
-  port: 1080
+  server: 95.47.149.79
+  port: 8090
   udp: true
   type: socks5
 - name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
-  server: 176.122.106.90
+  server: 91.237.241.106
   port: 1080
   udp: true
   type: socks5
 - name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaohe
-  server: 178.210.131.168
+  server: 178.210.132.251
   port: 1080
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

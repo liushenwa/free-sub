@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - xiaohe
-  server: 103.164.18.61
+  server: 103.164.176.57
   port: 1080
   udp: true
   type: socks4
 - name: 🇮🇳 印度 (India) 02 - xiaohe
-  server: 150.107.235.121
-  port: 1080
+  server: 103.224.54.233
+  port: 31433
   udp: true
   type: socks4
 proxy-groups:

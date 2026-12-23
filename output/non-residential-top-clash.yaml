@@ -5,8 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 - xiaohe
-  server: 47.85.37.60
-  port: 1080
+  server: 162.255.108.254
+  port: 5678
   udp: true
   type: socks4
 - name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
@@ -14,33 +14,59 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇯🇵 日本 (Japan) 03 - xiaohe
-  server: 103.248.150.238
-  port: 42000
-  udp: true
-  type: socks5
-  username: tB4vN7qP
-  password: J5rM2xL9
-- name: 🇯🇵 日本 (Japan) 04 - xiaohe
-  server: 103.248.150.50
-  port: 42000
-  udp: true
-  type: socks5
-  username: paZFN3JA
-  password: EGJDy5Kg
-- name: 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
-  server: 177.253.226.210
+- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
+  server: 187.251.238.214
   port: 1080
   udp: true
   type: socks4
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 31.42.2.113
-  port: 5678
+- name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  server: 148.230.167.199
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  server: 45.188.125.183
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  server: 187.251.224.85
+  port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  server: 117.7.83.190
-  port: 1081
+- name: 🇳🇱 荷兰 (Netherlands) 07 - xiaohe
+  server: 57.128.231.218
+  port: 1005
+  udp: true
+  type: socks5
+- name: 🇵🇸 PS 08 - xiaohe
+  server: 213.6.181.70
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇦🇱 AL 09 - xiaohe
+  server: 46.252.38.247
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇸 PS 10 - xiaohe
+  server: 213.6.253.113
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇷 巴西 (Brazil) 11 - xiaohe
+  server: 177.20.181.224
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 12 - xiaohe
+  server: 172.245.21.34
+  port: 41481
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 13 - xiaohe
+  server: 172.245.21.34
+  port: 39429
   udp: true
   type: socks5
 proxy-groups:
@@ -50,11 +76,17 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇯🇵 日本 (Japan) 03 - xiaohe
-  - 🇯🇵 日本 (Japan) 04 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 07 - xiaohe
+  - 🇵🇸 PS 08 - xiaohe
+  - 🇦🇱 AL 09 - xiaohe
+  - 🇵🇸 PS 10 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 11 - xiaohe
+  - 🇺🇸 美国 (United States) 12 - xiaohe
+  - 🇺🇸 美国 (United States) 13 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,10 +94,16 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 - xiaohe
   - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇯🇵 日本 (Japan) 03 - xiaohe
-  - 🇯🇵 日本 (Japan) 04 - xiaohe
-  - 🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 06 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 07 - xiaohe
+  - 🇵🇸 PS 08 - xiaohe
+  - 🇦🇱 AL 09 - xiaohe
+  - 🇵🇸 PS 10 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 11 - xiaohe
+  - 🇺🇸 美国 (United States) 12 - xiaohe
+  - 🇺🇸 美国 (United States) 13 - xiaohe
 rules:
 - MATCH,PROXIES

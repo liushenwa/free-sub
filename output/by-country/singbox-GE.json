@@ -1,0 +1,47 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "socks",
+      "server": "185.143.176.162",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "185.143.176.180",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇬🇪 格鲁吉亚 (Georgia) 02 - xiaohe"
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe",
+        "🇬🇪 格鲁吉亚 (Georgia) 02 - xiaohe"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇬🇪 格鲁吉亚 (Georgia) 01 - xiaohe",
+        "🇬🇪 格鲁吉亚 (Georgia) 02 - xiaohe"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

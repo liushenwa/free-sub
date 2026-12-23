@@ -5,22 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇻🇳 越南 (Vietnam) 01 - xiaohe
-  server: 103.184.113.236
-  port: 62000
+  server: 14.251.2.3
+  port: 4153
   udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
+  type: socks4
 - name: 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  server: 103.184.113.190
-  port: 62000
-  udp: true
-  type: socks5
-  username: qT46DZLv
-  password: jHsK2gqs
-- name: 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
-  server: 117.7.83.190
-  port: 1081
+  server: 101.99.23.101
+  port: 1080
   udp: true
   type: socks5
 proxy-groups:
@@ -30,7 +21,6 @@ proxy-groups:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,6 +28,5 @@ proxy-groups:
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 - xiaohe
   - 🇻🇳 越南 (Vietnam) 02 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

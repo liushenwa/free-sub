@@ -10,10 +10,10 @@ proxies:
   udp: true
   type: socks4
 - name: 🇵🇸 PS 02 - xiaohe
-  server: 213.6.193.82
+  server: 213.6.253.113
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

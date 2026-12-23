@@ -5,24 +5,17 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "171.5.13.77",
-      "server_port": 5678,
+      "server": "49.0.80.24",
+      "server_port": 1080,
       "version": "4",
       "tag": "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "125.26.4.197",
-      "server_port": 4145,
-      "version": "4",
+      "server": "118.174.255.77",
+      "server_port": 1080,
+      "version": "5",
       "tag": "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "182.53.96.56",
-      "server_port": 4145,
-      "version": "4",
-      "tag": "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
@@ -30,8 +23,7 @@
       "outbounds": [
         "auto",
         "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
@@ -39,8 +31,7 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 02 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

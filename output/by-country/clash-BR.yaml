@@ -10,20 +10,20 @@ proxies:
   udp: true
   type: socks4
 - name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
-  server: 186.194.127.41
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
   server: 177.66.43.189
   port: 4145
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
+- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
   server: 168.232.213.9
   port: 4153
   udp: true
   type: socks4
+- name: 🇧🇷 巴西 (Brazil) 04 - xiaohe
+  server: 177.20.181.224
+  port: 1080
+  udp: true
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

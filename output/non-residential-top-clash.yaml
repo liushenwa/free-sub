@@ -4,19 +4,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇪 德国 (Germany) 01 - xiaohe
-  server: 185.110.124.76
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
-  server: 103.1.105.10
-  port: 4153
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
-  server: 170.80.221.192
-  port: 4153
+- name: 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
+  server: 171.253.93.203
+  port: 1088
   udp: true
   type: socks4
 proxy-groups:
@@ -24,16 +14,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 (Germany) 01 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 (Germany) 01 - xiaohe
-  - 🇲🇾 马来西亚 (Malaysia) 02 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 01 ★★★★★ 移动家宽 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,24 +5,33 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "109.185.124.55",
+      "server": "81.181.194.200",
       "server_port": 1080,
       "version": "5",
       "tag": "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "89.28.16.242",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
+        "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe"
+        "🇲🇩 摩尔多瓦 (Moldova) 01 - xiaohe",
+        "🇲🇩 摩尔多瓦 (Moldova) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,141 +4,50 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  server: 184.183.151.89
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.27
+- name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  server: 175.100.101.110
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 32971
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 38943
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 44645
-  udp: true
-  type: socks5
-- name: 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
-  server: 49.0.80.24
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 37477
-  udp: true
-  type: socks5
-- name: 🇮🇩 印尼 (Indonesia) 08 ★★★★★ 家宽 - xiaohe
+- name: 🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe
   server: 103.18.47.79
   port: 4145
   udp: true
   type: socks4
-- name: 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 36253
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 42483
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 11 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 34159
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 12 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 34735
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 13 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 46165
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 14 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 38755
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 15 ★★★★★ 家宽 - xiaohe
-  server: 177.20.182.82
+- name: 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  server: 49.0.80.24
   port: 1080
   udp: true
   type: socks4
-- name: 🇧🇷 巴西 (Brazil) 16 ★★★★★ 家宽 - xiaohe
-  server: 170.81.70.121
+- name: 🇨🇾 塞浦路斯 (Cyprus) 04 ★★★★★ 家宽 - xiaohe
+  server: 87.228.195.70
   port: 1080
   udp: true
   type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 17 ★★★★★ 家宽 - xiaohe
-  server: 189.136.13.118
-  port: 1080
+- name: 🇹🇭 泰国 (Thailand) 05 ★★★★★ 家宽 - xiaohe
+  server: 171.5.13.77
+  port: 5678
   udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 18 ★★★★★ 家宽 - xiaohe
-  server: 68.228.235.95
-  port: 1080
-  udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 08 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 11 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 12 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 13 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 14 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 15 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 16 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 17 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 18 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 04 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 08 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 10 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 11 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 12 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 13 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 14 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 15 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 16 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 17 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 18 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 02 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇾 塞浦路斯 (Cyprus) 04 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 05 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

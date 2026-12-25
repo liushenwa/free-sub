@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 柬埔寨 (Cambodia) 01 ★★★★★ 家宽 - xiaohe
-  server: 36.37.224.122
+  server: 175.100.101.110
   port: 1080
   udp: true
-  type: socks5
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select

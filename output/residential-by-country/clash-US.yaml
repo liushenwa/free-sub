@@ -1,0 +1,81 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 38755
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 37477
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 33349
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 46165
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 32971
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 44645
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 44561
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 08 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 37621
+  udp: true
+  type: socks5
+- name: 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
+  server: 172.245.21.34
+  port: 42483
+  udp: true
+  type: socks4
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 08 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 08 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
+rules:
+- MATCH,PROXIES

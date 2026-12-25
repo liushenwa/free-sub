@@ -9,24 +9,17 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇱🇾 LY 02 - xiaohe
-  server: 102.38.24.77
-  port: 1080
-  udp: true
-  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇱🇾 LY 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇱🇾 LY 01 - xiaohe
-  - 🇱🇾 LY 02 - xiaohe
 rules:
 - MATCH,PROXIES

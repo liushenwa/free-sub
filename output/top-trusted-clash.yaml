@@ -4,106 +4,29 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 33349
+- name: 🇺🇸 美国 (United States) 01 - xiaohe
+  server: 162.255.108.254
+  port: 5678
   udp: true
   type: socks4
-- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 46165
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 32971
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 38755
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 44645
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 44561
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 37621
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 08 - xiaohe
-  server: 69.36.63.128
+- name: 🇪🇸 西班牙 (Spain) 02 - xiaohe
+  server: 31.14.207.2
   port: 1080
   udp: true
   type: socks4
-- name: 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 37477
-  udp: true
-  type: socks5
-- name: 🇵🇦 PA 10 ★★★★★ 家宽 - xiaohe
-  server: 190.218.162.253
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 11 - xiaohe
-  server: 172.245.21.34
-  port: 42837
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 12 - xiaohe
-  server: 172.245.21.34
-  port: 39429
-  udp: true
-  type: socks5
-- name: 🇺🇸 美国 (United States) 13 - xiaohe
-  server: 172.245.21.34
-  port: 40577
-  udp: true
-  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 08 - xiaohe
-  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 10 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 11 - xiaohe
-  - 🇺🇸 美国 (United States) 12 - xiaohe
-  - 🇺🇸 美国 (United States) 13 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 03 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 04 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 05 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 07 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 08 - xiaohe
-  - 🇺🇸 美国 (United States) 09 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 10 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 11 - xiaohe
-  - 🇺🇸 美国 (United States) 12 - xiaohe
-  - 🇺🇸 美国 (United States) 13 - xiaohe
+  - 🇺🇸 美国 (United States) 01 - xiaohe
+  - 🇪🇸 西班牙 (Spain) 02 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,18 +4,18 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  server: 110.34.28.123
+- name: 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  server: 178.183.215.187
   port: 1080
   udp: true
+  type: socks5
+- name: 🇭🇰 中国香港 (Hong Kong) 02 ★★★★★ 家宽 - xiaohe
+  server: 210.77.22.243
+  port: 7897
+  udp: true
   type: socks4
-- name: 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.27
+- name: 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
+  server: 110.34.28.123
   port: 1080
   udp: true
   type: socks4
@@ -25,7 +25,17 @@ proxies:
   udp: true
   type: socks4
 - name: 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
-  server: 177.47.137.102
+  server: 170.81.70.121
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
+  server: 171.5.13.77
+  port: 5678
+  udp: true
+  type: socks4
+- name: 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★★ 家宽 - xiaohe
+  server: 36.37.224.122
   port: 1080
   udp: true
   type: socks5
@@ -34,20 +44,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
   - 🇮🇳 印度 (India) 04 ★★★★★ 家宽 - xiaohe
   - 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 03 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇭🇰 中国香港 (Hong Kong) 02 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
   - 🇮🇳 印度 (India) 04 ★★★★★ 家宽 - xiaohe
   - 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 06 ★★★★★ 家宽 - xiaohe
+  - 🇰🇭 柬埔寨 (Cambodia) 07 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,41 +4,41 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  server: 111.92.189.158
+- name: 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  server: 178.183.64.178
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  server: 97.68.153.2
   port: 1080
   udp: true
   type: socks5
-- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+- name: 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  server: 177.247.9.82
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
   server: 200.114.67.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
-  server: 171.248.213.85
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇩 印尼 (Indonesia) 05 ★★★★☆ 家宽 - xiaohe
-  server: 45.198.153.62
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇾🇪 YE 06 ★★★★☆ 家宽 - xiaohe
-  server: 134.35.8.194
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 07 ★★★★☆ 家宽 - xiaohe
-  server: 213.231.47.254
+- name: 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
+  server: 170.81.70.121
   port: 1080
   udp: true
   type: socks5
+- name: 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
+  server: 171.243.26.106
+  port: 25522
+  udp: true
+  type: socks4
+- name: 🇳🇵 尼泊尔 (Nepal) 07 ★★★★☆ 家宽 - xiaohe
+  server: 110.34.28.123
+  port: 1080
+  udp: true
+  type: socks4
 - name: 🇬🇪 格鲁吉亚 (Georgia) 08 ★★★★☆ 家宽 - xiaohe
   server: 31.146.32.94
   port: 1080
@@ -49,26 +49,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇾🇪 YE 06 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 07 ★★★★☆ 家宽 - xiaohe
   - 🇬🇪 格鲁吉亚 (Georgia) 08 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇩 印尼 (Indonesia) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇾🇪 YE 06 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 04 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 05 ★★★★★ 家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 06 ★★★★☆ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 07 ★★★★☆ 家宽 - xiaohe
   - 🇬🇪 格鲁吉亚 (Georgia) 08 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "197.211.192.146",
+      "server": "178.253.99.53",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇿🇼 ZW 01 - xiaohe"
+      "tag": "🇸🇾 SY 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇿🇼 ZW 01 - xiaohe"
+        "🇸🇾 SY 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇿🇼 ZW 01 - xiaohe"
+        "🇸🇾 SY 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

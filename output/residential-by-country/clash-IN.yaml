@@ -5,12 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe
-  server: 103.157.194.196
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
-  server: 110.227.211.253
+  server: 122.160.175.87
   port: 1080
   udp: true
   type: socks4
@@ -20,13 +15,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -4,54 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  server: 103.18.47.79
-  port: 4145
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 42483
-  udp: true
-  type: socks5
-- name: 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
-  server: 110.34.28.123
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 04 ★★★★★ 家宽 - xiaohe
-  server: 187.223.113.51
+- name: 🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe
+  server: 177.247.9.82
   port: 1080
   udp: true
   type: socks5
-- name: 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
-  server: 103.157.194.196
+- name: 🇮🇳 印度 (India) 02 ★★★★★ 家宽 - xiaohe
+  server: 122.160.175.87
   port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇪 肯尼亚 (Kenya) 06 ★★★★★ 移动家宽 - xiaohe
-  server: 102.0.44.46
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  server: 171.243.24.202
-  port: 25522
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 08 ★★★★☆ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 33349
-  udp: true
-  type: socks5
-- name: 🇮🇳 印度 (India) 09 ★★★★☆ 家宽 - xiaohe
-  server: 110.227.211.253
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇸 美国 (United States) 10 ★★★★☆ 家宽 - xiaohe
-  server: 172.245.21.34
-  port: 44561
   udp: true
   type: socks4
 proxy-groups:
@@ -59,30 +19,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 06 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 09 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 10 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 02 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 03 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 04 ★★★★★ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 06 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 07 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 08 ★★★★☆ 家宽 - xiaohe
-  - 🇮🇳 印度 (India) 09 ★★★★☆ 家宽 - xiaohe
-  - 🇺🇸 美国 (United States) 10 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 02 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

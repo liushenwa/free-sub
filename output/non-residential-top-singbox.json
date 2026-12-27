@@ -5,87 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "148.230.133.130",
+      "server": "45.70.28.64",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "88.218.76.36",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇫🇷 法国 (France) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "46.252.38.247",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇦🇱 AL 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "217.145.94.124",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "82.160.138.58",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇵🇱 波兰 (Poland) 05 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "102.38.9.242",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇱🇾 LY 06 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "185.110.142.164",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "188.132.150.253",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇹🇷 土耳其 (Turkey) 08 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇫🇷 法国 (France) 02 - xiaohe",
-        "🇦🇱 AL 03 - xiaohe",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe",
-        "🇵🇱 波兰 (Poland) 05 - xiaohe",
-        "🇱🇾 LY 06 - xiaohe",
-        "🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 08 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-        "🇫🇷 法国 (France) 02 - xiaohe",
-        "🇦🇱 AL 03 - xiaohe",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe",
-        "🇵🇱 波兰 (Poland) 05 - xiaohe",
-        "🇱🇾 LY 06 - xiaohe",
-        "🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 08 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

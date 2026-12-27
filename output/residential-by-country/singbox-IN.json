@@ -5,33 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "103.157.194.196",
+      "server": "122.160.175.87",
       "server_port": 1080,
       "version": "4",
       "tag": "🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "110.227.211.253",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe"
+        "🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe",
-        "🇮🇳 印度 (India) 02 ★★★★☆ 家宽 - xiaohe"
+        "🇮🇳 印度 (India) 01 ★★★★★ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

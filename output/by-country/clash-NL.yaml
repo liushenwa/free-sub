@@ -4,22 +4,22 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇷 IR 01 - xiaohe
-  server: 185.187.48.202
-  port: 1080
+- name: 🇳🇱 荷兰 (Netherlands) 01 - xiaohe
+  server: 57.128.231.218
+  port: 1009
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇷 IR 01 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 01 - xiaohe
 rules:
 - MATCH,PROXIES

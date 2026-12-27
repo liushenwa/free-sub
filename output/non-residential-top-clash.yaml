@@ -3,16 +3,72 @@ socks-port: 7891
 allow-lan: true
 mode: rule
 log-level: info
-proxies: []
+proxies:
+- name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  server: 148.230.133.130
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇫🇷 法国 (France) 02 - xiaohe
+  server: 88.218.76.36
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇦🇱 AL 03 - xiaohe
+  server: 46.252.38.247
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  server: 217.145.94.124
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 82.160.138.58
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇱🇾 LY 06 - xiaohe
+  server: 102.38.9.242
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe
+  server: 185.110.142.164
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaohe
+  server: 188.132.150.253
+  port: 1080
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇫🇷 法国 (France) 02 - xiaohe
+  - 🇦🇱 AL 03 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇱🇾 LY 06 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
-  proxies: []
+  proxies:
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇫🇷 法国 (France) 02 - xiaohe
+  - 🇦🇱 AL 03 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇱🇾 LY 06 - xiaohe
+  - 🇸🇰 斯洛伐克 (Slovakia) 07 - xiaohe
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaohe
 rules:
 - MATCH,PROXIES

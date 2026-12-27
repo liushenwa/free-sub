@@ -4,9 +4,34 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe
-  server: 171.243.26.106
-  port: 25522
+- name: 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  server: 148.230.133.130
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇫🇷 法国 (France) 02 - xiaohe
+  server: 88.218.76.36
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇦🇱 AL 03 - xiaohe
+  server: 46.252.38.247
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  server: 217.145.94.124
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇱 波兰 (Poland) 05 - xiaohe
+  server: 82.160.138.58
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇱🇾 LY 06 - xiaohe
+  server: 102.38.9.242
+  port: 1080
   udp: true
   type: socks4
 proxy-groups:
@@ -14,12 +39,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇫🇷 法国 (France) 02 - xiaohe
+  - 🇦🇱 AL 03 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇱🇾 LY 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
+  - 🇫🇷 法国 (France) 02 - xiaohe
+  - 🇦🇱 AL 03 - xiaohe
+  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaohe
+  - 🇵🇱 波兰 (Poland) 05 - xiaohe
+  - 🇱🇾 LY 06 - xiaohe
 rules:
 - MATCH,PROXIES

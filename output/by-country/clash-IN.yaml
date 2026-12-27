@@ -8,6 +8,11 @@ proxies:
   server: 121.241.64.115
   port: 1080
   udp: true
+  type: socks5
+- name: 🇮🇳 印度 (India) 02 - xiaohe
+  server: 150.107.235.121
+  port: 1080
+  udp: true
   type: socks4
 proxy-groups:
 - name: PROXIES
@@ -15,11 +20,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇮🇳 印度 (India) 01 - xiaohe
+  - 🇮🇳 印度 (India) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇮🇳 印度 (India) 01 - xiaohe
+  - 🇮🇳 印度 (India) 02 - xiaohe
 rules:
 - MATCH,PROXIES

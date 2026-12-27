@@ -4,8 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇳 MN 01 - xiaohe
-  server: 43.231.114.52
+- name: 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
+  server: 91.139.81.211
   port: 1080
   udp: true
   type: socks5
@@ -14,12 +14,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇲🇳 MN 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇳 MN 01 - xiaohe
+  - 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

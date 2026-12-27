@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "43.231.114.52",
+      "server": "46.252.38.247",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇲🇳 MN 01 - xiaohe"
+      "version": "4",
+      "tag": "🇦🇱 AL 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇳 MN 01 - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇳 MN 01 - xiaohe"
+        "🇦🇱 AL 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

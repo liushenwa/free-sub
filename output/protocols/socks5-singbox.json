@@ -5,60 +5,60 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "177.247.9.82",
+      "server": "91.139.81.211",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "57.128.231.218",
-      "server_port": 1005,
-      "version": "5",
-      "tag": "🇳🇱 荷兰 (Netherlands) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "102.69.240.22",
+      "server": "148.230.167.199",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe"
+      "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "57.128.231.218",
-      "server_port": 1009,
-      "version": "5",
-      "tag": "🇳🇱 荷兰 (Netherlands) 04 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "43.231.114.52",
+      "server": "176.36.238.210",
       "server_port": 1080,
       "version": "5",
-      "tag": "🇲🇳 MN 05 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "178.253.99.68",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇸🇾 SY 04 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "176.241.182.72",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe",
-        "🇲🇳 MN 05 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
+        "🇸🇾 SY 04 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 ★★★★★ 家宽 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 02 - xiaohe",
-        "🇳🇬 尼日利亚 (Nigeria) 03 - xiaohe",
-        "🇳🇱 荷兰 (Netherlands) 04 - xiaohe",
-        "🇲🇳 MN 05 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
+        "🇸🇾 SY 04 - xiaohe",
+        "🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

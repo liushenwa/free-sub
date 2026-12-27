@@ -5,33 +5,42 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "110.34.28.123",
+      "server": "190.218.74.74",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe"
+      "version": "5",
+      "tag": "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "91.139.81.211",
+      "server": "177.20.182.82",
       "server_port": 1080,
-      "version": "5",
-      "tag": "🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe"
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.179.154.43",
+      "server_port": 4153,
+      "version": "4",
+      "tag": "🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe"
+        "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe"
+        "🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

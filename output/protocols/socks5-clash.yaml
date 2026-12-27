@@ -4,28 +4,38 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
-  server: 91.139.81.211
+- name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  server: 190.218.74.74
   port: 1080
   udp: true
   type: socks5
-- name: 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  server: 148.230.167.199
+- name: 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  server: 177.253.144.138
   port: 1080
   udp: true
   type: socks5
-- name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  server: 176.36.238.210
+- name: 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
+  server: 57.128.231.218
+  port: 1009
+  udp: true
+  type: socks5
+- name: 🇲🇳 MN 04 - xiaohe
+  server: 43.231.114.52
   port: 1080
   udp: true
   type: socks5
-- name: 🇸🇾 SY 04 - xiaohe
-  server: 178.253.99.68
+- name: 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  server: 187.251.233.237
   port: 1080
   udp: true
   type: socks5
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe
-  server: 176.241.182.72
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  server: 195.95.151.14
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
+  server: 194.44.130.218
   port: 1080
   udp: true
   type: socks5
@@ -34,20 +44,24 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇸🇾 SY 04 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
+  - 🇲🇳 MN 04 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 (Czech) 01 ★★★★★ 家宽 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 02 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 03 - xiaohe
-  - 🇸🇾 SY 04 - xiaohe
-  - 🇧🇬 保加利亚 (Bulgaria) 05 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇴 哥伦比亚 (Colombia) 02 - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 - xiaohe
+  - 🇲🇳 MN 04 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 05 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 rules:
 - MATCH,PROXIES

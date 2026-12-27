@@ -4,29 +4,36 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
-  server: 110.34.28.123
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe
-  server: 91.139.81.211
+- name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  server: 190.218.74.74
   port: 1080
   udp: true
   type: socks5
+- name: 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  server: 177.20.182.82
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
+  server: 31.179.154.43
+  port: 4153
+  udp: true
+  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
-  - 🇨🇿 捷克 (Czech) 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
 rules:
 - MATCH,PROXIES

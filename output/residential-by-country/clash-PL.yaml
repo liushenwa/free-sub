@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 31.179.154.43
-  port: 4153
+  server: 178.183.72.25
+  port: 1080
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

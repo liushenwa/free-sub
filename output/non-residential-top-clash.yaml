@@ -3,44 +3,16 @@ socks-port: 7891
 allow-lan: true
 mode: rule
 log-level: info
-proxies:
-- name: 🇵🇱 波兰 (Poland) 01 - xiaohe
-  server: 82.160.138.58
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  server: 194.44.187.242
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇦🇱 AL 03 - xiaohe
-  server: 46.252.38.247
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇵🇸 PS 04 - xiaohe
-  server: 213.6.181.70
-  port: 1080
-  udp: true
-  type: socks4
+proxies: []
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  - 🇦🇱 AL 03 - xiaohe
-  - 🇵🇸 PS 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
-  proxies:
-  - 🇵🇱 波兰 (Poland) 01 - xiaohe
-  - 🇺🇦 乌克兰 (Ukraine) 02 - xiaohe
-  - 🇦🇱 AL 03 - xiaohe
-  - 🇵🇸 PS 04 - xiaohe
+  proxies: []
 rules:
 - MATCH,PROXIES

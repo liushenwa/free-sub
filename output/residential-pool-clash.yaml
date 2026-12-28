@@ -4,17 +4,42 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  server: 190.218.74.74
-  port: 1080
+- name: 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
+  server: 103.18.47.79
+  port: 4145
   udp: true
-  type: socks5
-- name: 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
-  server: 177.20.182.82
+  type: socks4
+- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  server: 200.114.67.27
   port: 1080
   udp: true
   type: socks4
-- name: 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
+- name: 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  server: 177.247.9.82
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
+  server: 110.34.28.123
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
+  server: 103.157.194.196
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  server: 68.228.235.95
+  port: 1080
+  udp: true
+  type: socks5
+- name: 🇰🇪 肯尼亚 (Kenya) 07 ★★★★★ 移动家宽 - xiaohe
+  server: 102.0.44.46
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇱 波兰 (Poland) 08 ★★★★★ 移动家宽 - xiaohe
   server: 31.179.154.43
   port: 4153
   udp: true
@@ -24,16 +49,26 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 07 ★★★★★ 移动家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 ★★★★★ 移动家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇦 PA 01 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe
-  - 🇵🇱 波兰 (Poland) 03 ★★★★★ 移动家宽 - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 ★★★★★ 家宽 - xiaohe
+  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 03 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
+  - 🇮🇳 印度 (India) 05 ★★★★★ 家宽 - xiaohe
+  - 🇺🇸 美国 (United States) 06 ★★★★★ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 07 ★★★★★ 移动家宽 - xiaohe
+  - 🇵🇱 波兰 (Poland) 08 ★★★★★ 移动家宽 - xiaohe
 rules:
 - MATCH,PROXIES

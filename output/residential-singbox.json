@@ -5,78 +5,33 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "200.114.67.27",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "175.100.74.26",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
       "server": "102.0.44.46",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe"
     },
     {
       "type": "socks",
       "server": "115.79.27.18",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "95.3.66.230",
-      "server_port": 1080,
-      "version": "5",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "129.222.104.125",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "45.115.115.37",
-      "server_port": 9090,
-      "version": "4",
-      "tag": "🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe",
-        "🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe",
-        "🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe",
-        "🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe",
-        "🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe",
-        "🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

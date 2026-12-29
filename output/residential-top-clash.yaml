@@ -4,39 +4,14 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.27
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe
-  server: 175.100.74.26
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe
+- name: 🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe
   server: 102.0.44.46
   port: 1080
   udp: true
   type: socks4
-- name: 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
+- name: 🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe
   server: 115.79.27.18
   port: 1080
-  udp: true
-  type: socks4
-- name: 🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe
-  server: 95.3.66.230
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
-  server: 129.222.104.125
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe
-  server: 45.115.115.37
-  port: 9090
   udp: true
   type: socks4
 proxy-groups:
@@ -44,24 +19,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇪 肯尼亚 (Kenya) 03 ★★★★★ 移动家宽 - xiaohe
-  - 🇻🇳 越南 (Vietnam) 04 ★★★★☆ 家宽 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 ★★★★☆ 家宽 - xiaohe
-  - 🇳🇪 NE 06 ★★★★☆ 家宽 - xiaohe
-  - 🇧🇩 孟加拉 (Bangladesh) 07 ★★★★☆ 家宽 - xiaohe
+  - 🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

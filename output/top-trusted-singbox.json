@@ -4,16 +4,44 @@
   },
   "outbounds": [
     {
+      "type": "socks",
+      "server": "200.114.67.27",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "31.42.2.113",
+      "server_port": 5678,
+      "version": "4",
+      "tag": "🇵🇱 波兰 (Poland) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "45.70.28.64",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇧🇷 巴西 (Brazil) 03 - xiaohe"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
-        "auto"
+        "auto",
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 02 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
-      "outbounds": [],
+      "outbounds": [
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 02 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 03 - xiaohe"
+      ],
       "url": "https://www.gstatic.com/generate_204"
     },
     {

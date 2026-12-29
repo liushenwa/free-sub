@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "102.0.44.46",
+      "server": "200.114.67.27",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "115.79.27.18",
+      "server": "110.34.28.123",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "93.118.114.103",
-      "server_port": 1080,
+      "server": "31.42.2.113",
+      "server_port": 5678,
       "version": "4",
-      "tag": "🇮🇷 IR 03 - xiaohe"
+      "tag": "🇵🇱 波兰 (Poland) 03 - xiaohe"
     },
     {
       "type": "socks",
@@ -33,32 +33,122 @@
     },
     {
       "type": "socks",
-      "server": "190.97.250.118",
+      "server": "194.44.89.11",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇪 VE 05 - xiaohe"
+      "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "178.210.131.168",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "93.118.114.103",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇮🇷 IR 07 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "14.0.20.102",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇻🇳 越南 (Vietnam) 08 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "103.166.173.228",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 09 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "187.251.238.214",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇲🇽 墨西哥 (Mexico) 10 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "187.251.224.85",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇲🇽 墨西哥 (Mexico) 11 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "57.128.231.218",
+      "server_port": 1005,
+      "version": "4",
+      "tag": "🇳🇱 荷兰 (Netherlands) 12 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "69.36.63.128",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇸 美国 (United States) 13 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "109.248.131.121",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "46.160.89.114",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 15 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇮🇷 IR 03 - xiaohe",
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 - xiaohe",
         "🇧🇷 巴西 (Brazil) 04 - xiaohe",
-        "🇻🇪 VE 05 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
+        "🇮🇷 IR 07 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 08 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 09 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 10 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 11 - xiaohe",
+        "🇳🇱 荷兰 (Netherlands) 12 - xiaohe",
+        "🇺🇸 美国 (United States) 13 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 15 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇮🇷 IR 03 - xiaohe",
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 02 ★★★★★ 家宽 - xiaohe",
+        "🇵🇱 波兰 (Poland) 03 - xiaohe",
         "🇧🇷 巴西 (Brazil) 04 - xiaohe",
-        "🇻🇪 VE 05 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 06 - xiaohe",
+        "🇮🇷 IR 07 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 08 - xiaohe",
+        "🇳🇵 尼泊尔 (Nepal) 09 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 10 - xiaohe",
+        "🇲🇽 墨西哥 (Mexico) 11 - xiaohe",
+        "🇳🇱 荷兰 (Netherlands) 12 - xiaohe",
+        "🇺🇸 美国 (United States) 13 - xiaohe",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 14 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 15 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

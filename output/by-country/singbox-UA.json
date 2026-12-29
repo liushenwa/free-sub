@@ -5,24 +5,42 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "46.160.89.114",
+      "server": "176.122.117.59",
       "server_port": 1080,
-      "version": "4",
+      "version": "5",
       "tag": "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "195.95.151.12",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "195.95.151.14",
+      "server_port": 1080,
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

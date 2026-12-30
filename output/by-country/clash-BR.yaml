@@ -5,15 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 巴西 (Brazil) 01 - xiaohe
-  server: 187.60.37.14
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
   server: 45.229.157.97
   port: 1080
   udp: true
   type: socks4
+- name: 🇧🇷 巴西 (Brazil) 02 - xiaohe
+  server: 177.20.181.224
+  port: 1080
+  udp: true
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

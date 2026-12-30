@@ -4,13 +4,13 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇿🇦 南非 (South Africa) 01 - xiaohe
-  server: 196.251.209.89
+- name: 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
+  server: 103.181.122.37
   port: 1080
   udp: true
   type: socks4
-- name: 🇿🇦 南非 (South Africa) 02 - xiaohe
-  server: 102.218.47.55
+- name: 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
+  server: 202.5.39.45
   port: 1080
   udp: true
   type: socks4
@@ -19,14 +19,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇿🇦 南非 (South Africa) 01 - xiaohe
-  - 🇿🇦 南非 (South Africa) 02 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇿🇦 南非 (South Africa) 01 - xiaohe
-  - 🇿🇦 南非 (South Africa) 02 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
+  - 🇧🇩 孟加拉 (Bangladesh) 02 - xiaohe
 rules:
 - MATCH,PROXIES

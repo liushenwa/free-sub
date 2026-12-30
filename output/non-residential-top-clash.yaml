@@ -9,31 +9,17 @@ proxies:
   port: 1080
   udp: true
   type: socks4
-- name: 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
-  server: 185.110.142.164
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
-  server: 187.251.138.66
-  port: 1080
-  udp: true
-  type: socks4
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  - 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇲🇽 墨西哥 (Mexico) 01 - xiaohe
-  - 🇸🇰 斯洛伐克 (Slovakia) 02 - xiaohe
-  - 🇲🇽 墨西哥 (Mexico) 03 - xiaohe
 rules:
 - MATCH,PROXIES

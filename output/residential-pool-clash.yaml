@@ -4,38 +4,8 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
-  server: 178.183.72.25
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  server: 200.114.67.27
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  server: 175.100.101.110
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
+- name: 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
   server: 110.34.28.123
-  port: 1080
-  udp: true
-  type: socks4
-- name: 🇵🇦 PA 05 ★★★★★ 家宽 - xiaohe
-  server: 190.218.74.74
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇰🇭 柬埔寨 (Cambodia) 06 ★★★★★ 家宽 - xiaohe
-  server: 36.37.224.122
-  port: 1080
-  udp: true
-  type: socks5
-- name: 🇧🇷 巴西 (Brazil) 07 ★★★★★ 家宽 - xiaohe
-  server: 177.20.182.82
   port: 1080
   udp: true
   type: socks4
@@ -44,24 +14,12 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 05 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 06 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 07 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe
-  - 🇨🇱 智利 (Chile) 02 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 03 ★★★★★ 家宽 - xiaohe
-  - 🇳🇵 尼泊尔 (Nepal) 04 ★★★★★ 家宽 - xiaohe
-  - 🇵🇦 PA 05 ★★★★★ 家宽 - xiaohe
-  - 🇰🇭 柬埔寨 (Cambodia) 06 ★★★★★ 家宽 - xiaohe
-  - 🇧🇷 巴西 (Brazil) 07 ★★★★★ 家宽 - xiaohe
+  - 🇳🇵 尼泊尔 (Nepal) 01 ★★★★★ 家宽 - xiaohe
 rules:
 - MATCH,PROXIES

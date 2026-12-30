@@ -5,31 +5,17 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "102.218.47.52",
+      "server": "196.251.209.89",
       "server_port": 1080,
       "version": "4",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "196.251.209.89",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe"
-    },
-    {
-      "type": "socks",
       "server": "102.218.47.55",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇿🇦 南非 (South Africa) 03 - xiaohe"
-    },
-    {
-      "type": "socks",
-      "server": "196.251.222.74",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇿🇦 南非 (South Africa) 04 - xiaohe"
+      "tag": "🇿🇦 南非 (South Africa) 02 - xiaohe"
     },
     {
       "type": "selector",
@@ -37,9 +23,7 @@
       "outbounds": [
         "auto",
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
-        "🇿🇦 南非 (South Africa) 02 - xiaohe",
-        "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe"
+        "🇿🇦 南非 (South Africa) 02 - xiaohe"
       ]
     },
     {
@@ -47,9 +31,7 @@
       "tag": "auto",
       "outbounds": [
         "🇿🇦 南非 (South Africa) 01 - xiaohe",
-        "🇿🇦 南非 (South Africa) 02 - xiaohe",
-        "🇿🇦 南非 (South Africa) 03 - xiaohe",
-        "🇿🇦 南非 (South Africa) 04 - xiaohe"
+        "🇿🇦 南非 (South Africa) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

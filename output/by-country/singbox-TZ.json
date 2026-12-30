@@ -11,27 +11,18 @@
       "tag": "🇹🇿 TZ 01 - xiaohe"
     },
     {
-      "type": "socks",
-      "server": "165.16.192.65",
-      "server_port": 1080,
-      "version": "4",
-      "tag": "🇹🇿 TZ 02 - xiaohe"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇿 TZ 01 - xiaohe",
-        "🇹🇿 TZ 02 - xiaohe"
+        "🇹🇿 TZ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇿 TZ 01 - xiaohe",
-        "🇹🇿 TZ 02 - xiaohe"
+        "🇹🇿 TZ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

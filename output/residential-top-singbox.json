@@ -5,51 +5,60 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "200.114.67.27",
+      "server": "102.0.44.132",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
+      "version": "5",
+      "tag": "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "201.184.186.226",
+      "server": "177.20.182.82",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "181.129.57.10",
+      "server": "115.79.27.18",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe"
+      "tag": "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "181.129.214.180",
+      "server": "183.88.240.139",
+      "server_port": 4153,
+      "version": "4",
+      "tag": "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "110.227.211.253",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+      "tag": "🇮🇳 印度 (India) 05 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 05 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+        "🇰🇪 肯尼亚 (Kenya) 01 ★★★★★ 移动家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 04 ★★★★☆ 家宽 - xiaohe",
+        "🇮🇳 印度 (India) 05 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

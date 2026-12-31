@@ -5,51 +5,51 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "49.0.80.24",
+      "server": "200.114.67.27",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe"
+      "tag": "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "171.248.219.139",
+      "server": "177.20.182.82",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "181.129.210.251",
-      "server_port": 1080,
+      "server": "118.175.225.3",
+      "server_port": 4145,
       "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe"
+      "tag": "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "181.129.57.10",
+      "server": "195.162.89.5",
       "server_port": 1080,
-      "version": "4",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+      "version": "5",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 04 ★★★★☆ 家宽 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 ★★★★☆ 家宽 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 ★★★★★ 家宽 - xiaohe",
-        "🇻🇳 越南 (Vietnam) 02 ★★★★☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 03 ★★★☆☆ 家宽 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 04 ★★★☆☆ 家宽 - xiaohe"
+        "🇨🇱 智利 (Chile) 01 ★★★★★ 家宽 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 02 ★★★★★ 家宽 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 04 ★★★★☆ 家宽 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

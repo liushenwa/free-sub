@@ -1,50 +1,44 @@
 {
-  "generated_at": "2026-12-31T12:04:50.252702+00:00",
-  "total": 23,
+  "generated_at": "2026-12-31T19:24:18.765041+00:00",
+  "total": 17,
   "residential": 4,
-  "non_residential": 19,
-  "top_trusted": 4,
+  "non_residential": 13,
+  "top_trusted": 2,
   "stable": 0,
   "residential_premium": 0,
   "residential_stars": {
-    "3": 2,
-    "4": 1,
-    "5": 1
+    "3": 0,
+    "4": 2,
+    "5": 2
   },
   "protocols": {
-    "socks4": 18,
-    "socks5": 5
+    "socks4": 13,
+    "socks5": 4
   },
   "anonymity": {
-    "unknown": 23
+    "unknown": 17
   },
   "net_types": {
     "residential": 4,
-    "unknown": 18,
-    "datacenter": 1
+    "unknown": 13
   },
   "risk_buckets": {
-    "0-20": 2,
-    "21-40": 20,
-    "41-60": 1,
+    "0-20": 4,
+    "21-40": 10,
+    "41-60": 3,
     "61-75": 0,
     "76-100": 0
   },
   "countries": {
-    "CO": 4,
-    "VN": 1,
+    "BR": 3,
+    "CL": 1,
     "TH": 1,
-    "ZA": 2,
-    "NP": 1,
-    "SE": 1,
-    "UG": 1,
-    "TR": 1,
-    "NL": 1,
+    "UA": 2,
+    "CO": 3,
     "ID": 2,
-    "UA": 3,
-    "BR": 2,
-    "US": 1,
-    "MX": 1,
-    "IN": 1
+    "CZ": 1,
+    "NL": 1,
+    "KZ": 1,
+    "MX": 2
   }
 }

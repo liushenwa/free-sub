@@ -5,33 +5,51 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "115.79.27.18",
+      "server": "181.129.57.10",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe"
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe"
     },
     {
       "type": "socks",
-      "server": "187.251.138.66",
+      "server": "181.129.210.251",
       "server_port": 1080,
       "version": "4",
-      "tag": "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "171.248.219.139",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe"
+    },
+    {
+      "type": "socks",
+      "server": "181.129.151.99",
+      "server_port": 1080,
+      "version": "4",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 ★★★★☆ 家宽 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 02 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 01 ★★★☆☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 02 ★★★☆☆ 家宽 - xiaohe",
+        "🇻🇳 越南 (Vietnam) 03 ★★★★☆ 家宽 - xiaohe",
+        "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

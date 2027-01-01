@@ -4,29 +4,57 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇸🇪 瑞典 (Sweden) 01 - xiaohe
-  server: 217.215.74.95
+- name: 🇧🇷 巴西 (Brazil) 01 - xiaohe
+  server: 177.92.78.138
   port: 1080
   udp: true
   type: socks4
-- name: 🇵🇱 波兰 (Poland) 02 - xiaohe
-  server: 212.87.243.81
+- name: 🇵🇸 PS 02 - xiaohe
+  server: 213.6.181.70
   port: 1080
   udp: true
   type: socks4
+- name: 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  server: 177.66.43.189
+  port: 4145
+  udp: true
+  type: socks4
+- name: 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  server: 187.251.138.66
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇸 PS 05 - xiaohe
+  server: 213.6.253.113
+  port: 1080
+  udp: true
+  type: socks4
+- name: 🇵🇸 PS 06 - xiaohe
+  server: 213.6.241.27
+  port: 1080
+  udp: true
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 (Sweden) 01 - xiaohe
-  - 🇵🇱 波兰 (Poland) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 - xiaohe
+  - 🇵🇸 PS 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  - 🇵🇸 PS 05 - xiaohe
+  - 🇵🇸 PS 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 (Sweden) 01 - xiaohe
-  - 🇵🇱 波兰 (Poland) 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 01 - xiaohe
+  - 🇵🇸 PS 02 - xiaohe
+  - 🇧🇷 巴西 (Brazil) 03 - xiaohe
+  - 🇲🇽 墨西哥 (Mexico) 04 - xiaohe
+  - 🇵🇸 PS 05 - xiaohe
+  - 🇵🇸 PS 06 - xiaohe
 rules:
 - MATCH,PROXIES

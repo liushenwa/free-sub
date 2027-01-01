@@ -5,10 +5,10 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 - xiaohe
-  server: 213.247.41.52
-  port: 1080
+  server: 57.128.231.218
+  port: 1009
   udp: true
-  type: socks4
+  type: socks5
 proxy-groups:
 - name: PROXIES
   type: select

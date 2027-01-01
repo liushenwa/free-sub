@@ -5,24 +5,24 @@
   "outbounds": [
     {
       "type": "socks",
-      "server": "31.179.154.43",
-      "server_port": 4153,
+      "server": "78.155.67.240",
+      "server_port": 1080,
       "version": "4",
-      "tag": "🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe"
+      "tag": "🇸🇾 SY 01 - xiaohe"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe"
+        "🇸🇾 SY 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇱 波兰 (Poland) 01 ★★★★★ 移动家宽 - xiaohe"
+        "🇸🇾 SY 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
